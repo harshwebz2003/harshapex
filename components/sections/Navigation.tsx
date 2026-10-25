@@ -11,6 +11,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const navLinks = [
   { label: 'Solutions', href: '#solutions' },
+  { label: 'POS System', href: '/pos', badge: 'SAAS' },
   { label: 'Products', href: '#products' },
   { label: 'Work', href: '#projects' },
   { label: 'About', href: '#about' },
@@ -56,6 +57,14 @@ export default function Navigation() {
   const scrollTo = (href: string) => {
     setIsOpen(false);
     document.body.style.overflow = '';
+    if (href.startsWith('/')) {
+      window.location.href = href;
+      return;
+    }
+    if (typeof window !== 'undefined' && window.location.pathname !== '/') {
+      window.location.href = '/' + href;
+      return;
+    }
     setTimeout(() => {
       const el = document.querySelector(href);
       if (el) {
@@ -86,9 +95,14 @@ export default function Navigation() {
               <li key={link.label}>
                 <button
                   onClick={() => scrollTo(link.href)}
-                  className="relative text-sm text-[#E7D8FF]/70 hover:text-white transition-colors duration-300 group py-1 tracking-[0.03em] cursor-pointer"
+                  className="relative text-sm text-[#E7D8FF]/70 hover:text-white transition-colors duration-300 group py-1 tracking-[0.03em] cursor-pointer inline-flex items-center gap-1.5"
                 >
                   {link.label}
+                  {link.badge && (
+                    <span className="text-[9px] font-mono font-bold px-1.5 py-0.2 rounded-full bg-[#6DD5C4]/15 text-[#6DD5C4] border border-[#6DD5C4]/30 uppercase tracking-wider">
+                      {link.badge}
+                    </span>
+                  )}
                   <span className="absolute -bottom-0.5 left-0 w-0 h-[1.5px] bg-gradient-to-r from-[#6DD5C4] to-[#B8C0FF] group-hover:w-full transition-all duration-300 ease-out" />
                 </button>
               </li>
@@ -183,9 +197,14 @@ export default function Navigation() {
               <li key={link.label} className="menu-item opacity-0 w-full text-center">
                 <button
                   onClick={() => scrollTo(link.href)}
-                  className="w-full py-2 text-2xl sm:text-3xl font-medium text-[#E7D8FF]/90 hover:text-white transition-colors cursor-pointer font-display"
+                  className="w-full py-2 text-2xl sm:text-3xl font-medium text-[#E7D8FF]/90 hover:text-white transition-colors cursor-pointer font-display inline-flex items-center justify-center gap-2"
                 >
                   {link.label}
+                  {link.badge && (
+                    <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-[#6DD5C4]/20 text-[#6DD5C4] border border-[#6DD5C4]/40 uppercase tracking-widest">
+                      {link.badge}
+                    </span>
+                  )}
                 </button>
               </li>
             ))}

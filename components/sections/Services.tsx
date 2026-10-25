@@ -199,17 +199,28 @@ function ServiceCard({ service, index }: { service: ServiceItem; index: number }
         </div>
 
         {/* CTA Inquire Action */}
-        <a
-          href={waUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 text-[#6DD5C4] group-hover:text-[#6DD5C4] text-xs font-mono font-semibold tracking-wider uppercase transition-all duration-300 hover:underline"
-        >
-          <span>Inquire Solution</span>
-          <span className="translate-x-0 group-hover:translate-x-1.5 transition-transform duration-300 font-bold">
-            →
-          </span>
-        </a>
+        <div className="flex flex-wrap items-center gap-3">
+          {service.number === '02' && (
+            <a
+              href="/pos"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#6DD5C4]/15 hover:bg-[#6DD5C4]/25 border border-[#6DD5C4]/40 text-[#6DD5C4] text-[11px] font-mono font-bold tracking-wider uppercase transition-all duration-300 shadow-[0_0_15px_rgba(109,213,196,0.2)] hover:scale-105"
+            >
+              <span>Explore POS SaaS (Rs. 2,500/mo)</span>
+              <span>→</span>
+            </a>
+          )}
+          <a
+            href={waUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-[#6DD5C4] group-hover:text-[#6DD5C4] text-xs font-mono font-semibold tracking-wider uppercase transition-all duration-300 hover:underline"
+          >
+            <span>Inquire Solution</span>
+            <span className="translate-x-0 group-hover:translate-x-1.5 transition-transform duration-300 font-bold">
+              →
+            </span>
+          </a>
+        </div>
       </div>
 
       {/* Bottom border glow */}
@@ -473,14 +484,22 @@ export default function Services() {
                 Whether you need a specialized retail POS, restaurant billing software, delivery tracking system, or custom business portal — we design and develop any system tailored exactly to your budget and operational needs.
               </p>
             </div>
-            <a
-              href="https://wa.me/94770663154?text=Hello%20Harsh%20Apex,%20I%20would%20like%20to%20discuss%20a%20Custom%20POS,%20ERP,%20or%20Mobile%20App%20tailored%20to%20my%20budget."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto shrink-0 px-7 sm:px-9 py-3.5 sm:py-4 rounded-full bg-gradient-to-r from-[#6DD5C4] via-[#B8C0FF] to-[#E7D8FF] text-[#0D0B1A] font-semibold text-xs md:text-sm uppercase tracking-wider font-mono shadow-[0_0_35px_rgba(109,213,196,0.35)] hover:shadow-[0_0_50px_rgba(109,213,196,0.6)] hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer text-center"
-            >
-              Get Any System on Your Budget →
-            </a>
+            <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto shrink-0">
+              <a
+                href="/pos"
+                className="w-full sm:w-auto px-6 py-3.5 sm:py-4 rounded-full bg-white/[0.08] hover:bg-white/[0.15] border border-[#6DD5C4]/50 text-[#6DD5C4] font-semibold text-xs md:text-sm uppercase tracking-wider font-mono hover:scale-105 active:scale-95 transition-all duration-300 text-center"
+              >
+                Explore POS SaaS (Rs. 2,500/mo) →
+              </a>
+              <a
+                href="https://wa.me/94770663154?text=Hello%20Harsh%20Apex,%20I%20would%20like%20to%20discuss%20a%20Custom%20POS,%20ERP,%20or%20Mobile%20App%20tailored%20to%20my%20budget."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-7 sm:px-9 py-3.5 sm:py-4 rounded-full bg-gradient-to-r from-[#6DD5C4] via-[#B8C0FF] to-[#E7D8FF] text-[#0D0B1A] font-semibold text-xs md:text-sm uppercase tracking-wider font-mono shadow-[0_0_35px_rgba(109,213,196,0.35)] hover:shadow-[0_0_50px_rgba(109,213,196,0.6)] hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer text-center"
+              >
+                Get Custom System →
+              </a>
+            </div>
           </div>
         </div>
       </div>
