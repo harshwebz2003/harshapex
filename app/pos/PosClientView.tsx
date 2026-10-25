@@ -555,31 +555,62 @@ export default function PosClientView() {
             </div>
           </div>
 
-          {/* Smartphone Interface Floating Preview */}
-          <div className="mt-8 lg:mt-10 p-6 rounded-2xl bg-gradient-to-r from-[#1A1630]/90 to-[#120F26]/90 border border-white/10 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-[#6DD5C4]/15 border border-[#6DD5C4]/30 flex items-center justify-center text-2xl">
-                📱
-              </div>
+          {/* Smartphone Interface Floating Preview & Official Promo Poster */}
+          <div className="mt-8 lg:mt-10 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#1A1630]/95 via-[#120F26]/98 to-[#0D0B1A] border-2 border-[#6DD5C4]/40 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 shadow-[0_10px_40px_rgba(0,0,0,0.5)]">
+            <div className="flex items-center gap-5">
+              <a
+                href="https://pos.harshapex.com.lk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative w-24 sm:w-28 shrink-0 aspect-[4/5] rounded-xl overflow-hidden border border-[#6DD5C4]/50 shadow-[0_0_20px_rgba(109,213,196,0.3)] hover:scale-105 transition-transform"
+                title="Click poster to open pos.harshapex.com.lk"
+              >
+                <Image
+                  src="/images/harsh-apex-mobile-pos-ad.jpg"
+                  alt="Harsh Apex Mobile POS — කඩේ ගණන් දැන් ඔබේ අතේ!"
+                  fill
+                  className="object-cover object-top"
+                />
+              </a>
               <div>
-                <h4 className="text-sm sm:text-base font-bold font-display text-white">
-                  Smartphone & Tablet Mobile Ready
+                <span className="text-[10px] font-mono font-bold text-[#6DD5C4] uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#6DD5C4]/15 border border-[#6DD5C4]/30">
+                  SRI LANKAN RETAIL AD
+                </span>
+                <h4 className="text-base sm:text-xl font-bold font-display text-white mt-1">
+                  කඩේ ගණන් දැන් ඔබේ අතේ!
                 </h4>
-                <p className="text-xs text-[#E7D8FF]/70 font-light">
-                  Use your phone as a mobile billing terminal on shop floor or during deliveries.
+                <p className="text-xs sm:text-sm text-[#E7D8FF]/75 font-light mt-0.5">
+                  Harsh Apex Mobile POS — ඔබේ Phone එක දැන් POS එකක්. රු. 2,500/මාසයකට.
                 </p>
+                <div className="flex flex-wrap items-center gap-2 mt-2.5">
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-white/[0.05] border border-white/10 text-white/80">
+                    Android &amp; iPhone
+                  </span>
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-white/[0.05] border border-white/10 text-white/80">
+                    දින 7ක් Free Trial
+                  </span>
+                </div>
               </div>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-white/[0.05] border border-white/10 text-white/80">
-                ✓ No App Store Download Required
-              </span>
-              <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-white/[0.05] border border-white/10 text-white/80">
-                ✓ Touch Optimized
-              </span>
-              <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-[#6DD5C4]/15 border border-[#6DD5C4]/30 text-[#6DD5C4]">
-                ✓ Cloud Synchronized
-              </span>
+
+            <div className="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto shrink-0">
+              <a
+                href="https://pos.harshapex.com.lk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-gradient-to-r from-[#6DD5C4] via-[#B8C0FF] to-[#E7D8FF] text-[#0D0B1A] font-bold text-xs uppercase tracking-wider font-mono shadow-[0_0_25px_rgba(109,213,196,0.35)] hover:shadow-[0_0_35px_rgba(109,213,196,0.55)] hover:scale-105 active:scale-95 transition-all text-center flex items-center justify-center gap-1.5"
+              >
+                <span>Launch POS App</span>
+                <span>↗</span>
+              </a>
+              <a
+                href="https://wa.me/94770663154?text=Hi%20Harsh%20Apex%2C%20I%20saw%20the%20Mobile%20POS%20poster%20and%20want%20to%20start%20the%20free%20trial."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-5 py-3.5 rounded-full bg-[#25D366]/20 hover:bg-[#25D366]/30 border border-[#25D366]/40 text-[#25D366] font-bold text-xs uppercase tracking-wider font-mono transition-all text-center"
+              >
+                Trial (077 066 3154) 💬
+              </a>
             </div>
           </div>
         </div>

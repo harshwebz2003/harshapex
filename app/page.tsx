@@ -21,6 +21,8 @@ import FAQ from '@/components/sections/FAQ';
 import CTA from '@/components/sections/CTA';
 import Footer from '@/components/sections/Footer';
 import WhatsAppButton from '@/components/sections/WhatsAppButton';
+import PosAdSection from '@/components/sections/PosAdSection';
+import PosPromoAd from '@/components/sections/PosPromoAd';
 
 const LoadingScreen = dynamic(() => import('@/components/sections/LoadingScreen'), { ssr: false });
 
@@ -48,6 +50,9 @@ export default function HomePage() {
 
         {/* 6. Products Showcase (Flagship Business Suites) */}
         <ProductsShowcase />
+
+        {/* 6.1 Featured POS Promo Ad Section (Official Retail Banner) */}
+        <PosAdSection />
 
         {/* 7. Why Choose Us (We Don't Just Design. We Build.) */}
         <WhyChooseUs />
@@ -81,6 +86,9 @@ export default function HomePage() {
 
         {/* 17. Footer */}
         <Footer />
+
+        {/* Floating POS Promo Ad (Interactive Docked Card) */}
+        <PosPromoAd />
 
         {/* Floating WhatsApp Quick Action Button */}
         <WhatsAppButton />
