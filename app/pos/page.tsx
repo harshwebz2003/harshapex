@@ -11,12 +11,18 @@ export const metadata: Metadata = {
     'POS Software Sri Lanka',
     'Retail Billing Software Sri Lanka',
     'Point of Sale Sri Lanka',
+    'Mobile POS system Sri Lanka',
     'Colombo POS system',
-    'Mini Mart POS',
+    'Mini Mart POS Sri Lanka',
     'Grocery POS Sri Lanka',
     'Thermal receipt printer POS',
     'Barcode billing software',
     'Cloud POS Rs 2500 month',
+    'Sinhala POS software',
+    'කඩේ POS සිස්ටම්',
+    'POS machine price Sri Lanka',
+    'retail stock management Sri Lanka',
+    'pos.harshapex.com.lk',
   ],
   alternates: {
     canonical: 'https://harshapex.com.lk/pos',
@@ -29,21 +35,31 @@ export const metadata: Metadata = {
     siteName: 'Harsh Apex Digital Solutions',
     images: [
       {
-        url: 'https://harshapex.com.lk/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Harsh Apex POS Software Sri Lanka',
+        url: 'https://harshapex.com.lk/images/harsh-apex-mobile-pos-ad.jpg',
+        width: 1080,
+        height: 1350,
+        alt: 'Harsh Apex Mobile POS — කඩේ ගණන් දැන් ඔබේ අතේ! රු. 2,500/මාසයකට',
       },
     ],
     locale: 'en_US',
+    alternateLocale: ['si_LK'],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Harsh Apex POS | Retail Billing Software Sri Lanka | Rs. 2,500/Month',
     description:
-      'Modern POS software for Sri Lankan retail shops and mini marts. Rs. 2,500/month with 7-Day Free Trial.',
-    images: ['https://harshapex.com.lk/og-image.png'],
+      'Modern POS software for Sri Lankan retail shops and mini marts. Rs. 2,500/month with 7-Day Free Trial. Barcode scanning & thermal receipts.',
+    images: ['https://harshapex.com.lk/images/harsh-apex-mobile-pos-ad.jpg'],
+  },
+  other: {
+    'geo.region': 'LK-11, LK-31, LK-33',
+    'geo.placename': 'Colombo, Western Province, Sri Lanka',
+    'geo.position': '6.9271;79.8612',
+    'ICBM': '6.9271, 79.8612',
+    'DC.title': 'Harsh Apex POS - Retail Billing Software Sri Lanka',
+    'DC.creator': 'Harsh Apex Digital Solutions',
+    'DC.coverage': 'Sri Lanka, Colombo, Galle, Kandy, Matara, Islandwide',
   },
 };
 
@@ -51,6 +67,23 @@ export default function PosPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: 'https://harshapex.com.lk',
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'POS System',
+            item: 'https://harshapex.com.lk/pos',
+          },
+        ],
+      },
       {
         '@type': 'SoftwareApplication',
         name: 'Harsh Apex POS',
