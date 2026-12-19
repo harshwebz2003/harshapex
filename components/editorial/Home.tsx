@@ -1,7 +1,9 @@
 'use client';
 
 import Image from 'next/image';
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
+import OriginalHero from './OriginalHero';
+import Gallery3D from './Gallery3D';
 import { Arrow, CursorLabel, Magnetic, SiteFooter, SiteNav, useEditorialMotion } from './Chrome';
 import { brands, clients, EMAIL, faqs, PHONE, products, services, steps, WA, wa, work } from './data';
 
@@ -10,31 +12,6 @@ function Label({ children, light }: { children: React.ReactNode; light?: boolean
     <p className={`ed-sans text-[12px] uppercase tracking-[0.18em] flex items-center gap-3 ${light ? 'text-white/50' : 'text-[#6b665f]'}`}>
       <span className={`h-px w-8 ${light ? 'bg-white/40' : 'bg-[#161514]/40'}`} /> {children}
     </p>
-  );
-}
-
-function HeroVideo() {
-  const ref = useRef<HTMLVideoElement>(null);
-  useEffect(() => {
-    const v = ref.current;
-    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-    if (conn?.saveData) return;
-    v.src = window.innerWidth < 900 ? '/visuals/hero-reel-720.mp4' : '/visuals/hero-reel.mp4';
-    v.play().catch(() => {});
-  }, []);
-  return (
-    <video
-      ref={ref}
-      className="absolute inset-0 h-full w-full object-cover object-[60%_50%] opacity-0 transition-opacity duration-[1.5s]"
-      poster="/visuals/hero-studio.webp"
-      muted
-      loop
-      playsInline
-      preload="none"
-      aria-hidden
-      onPlaying={(e) => (e.currentTarget.style.opacity = '1')}
-    />
   );
 }
 
@@ -50,37 +27,7 @@ export default function EditorialHome() {
       <div aria-hidden className="ed-grain" />
 
       <main id="main">
-        {/* ——— HERO (cinematic, full-bleed) ——— */}
-        <section data-hero className="relative h-[100svh] min-h-[600px] overflow-hidden bg-[#0e0d0c] text-[#EFECE6]" aria-labelledby="hero-title">
-          <div data-hero-img className="absolute inset-0 will-change-transform">
-            <Image src="/visuals/hero-studio.webp" alt="Harsh Apex website design on a desktop monitor and phone in a sunlit stone studio" fill priority sizes="100vw" className="object-cover object-[60%_50%]" />
-            <HeroVideo />
-          </div>
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(14,13,12,.55)_0%,rgba(14,13,12,.1)_35%,rgba(14,13,12,.35)_60%,rgba(14,13,12,.92)_100%)]" />
-          <div className="absolute inset-0 [background:radial-gradient(ellipse_at_center,transparent_45%,rgba(0,0,0,.55)_100%)]" />
-          <div data-hero-copy className="relative h-full mx-auto max-w-[1440px] px-5 sm:px-10 flex flex-col justify-end pb-10 sm:pb-14">
-            <div className="flex items-center justify-between ed-sans text-[12px] uppercase tracking-[0.18em] text-white/70">
-              <span className="flex items-center gap-3"><span className="h-px w-8 bg-white/50" />Web design & software studio</span>
-              <span className="hidden sm:inline">Galle, Sri Lanka — 6.03° N</span>
-            </div>
-            <h1 id="hero-title" data-split className="ed-serif mt-5 text-[15vw] sm:text-[12.5vw] lg:text-[11vw] leading-[0.86] tracking-[-0.04em]">
-              Digital craft <br />for <em>ambitious</em> brands.
-            </h1>
-            <div className="mt-8 sm:mt-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-t border-white/20 pt-6">
-              <p className="ed-sans max-w-xl text-[16px] sm:text-[18px] leading-relaxed text-white/80">
-                Premium websites, online stores, POS, ERP and AI automation — designed and built for businesses that want to look world-class.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <Magnetic href="#contact" className="items-center gap-2 rounded-full bg-[#EFECE6] text-[#161514] px-7 py-4 ed-sans text-[15px] hover:bg-white transition-colors">
-                  Start a project <Arrow />
-                </Magnetic>
-                <Magnetic href="#work" className="items-center gap-2 rounded-full border border-white/35 px-7 py-4 ed-sans text-[15px] hover:border-white transition-colors">
-                  View our work
-                </Magnetic>
-              </div>
-            </div>
-          </div>
-        </section>
+        <OriginalHero />
 
         {/* ——— CLIENTS (real client logos) ——— */}
         <section aria-labelledby="clients-title" className="py-20 sm:py-28 overflow-hidden">
@@ -140,8 +87,10 @@ export default function EditorialHome() {
           </div>
         </section>
 
+        <Gallery3D />
+
         {/* ——— SERVICES (chapters with custom visuals) ——— */}
-        <section id="services" className="scroll-mt-20 pt-10 sm:pt-16" aria-labelledby="services-title">
+        <section id="services" className="scroll-mt-20 pt-24 sm:pt-36" aria-labelledby="services-title">
           <div className="mx-auto max-w-[1440px] px-5 sm:px-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div>
               <Label>Capabilities</Label>

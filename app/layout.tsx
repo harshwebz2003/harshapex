@@ -465,7 +465,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body className={`${magoa.variable} bg-[#EFECE6] text-[#161514] antialiased overflow-x-hidden w-full max-w-full min-h-screen transition-colors duration-500`}>
+      <body className={`${magoa.variable} bg-[#EFECE6] text-[#161514] antialiased overflow-x-clip w-full max-w-full min-h-screen transition-colors duration-500`}>
           <LenisProvider>
             {children}
           </LenisProvider>
