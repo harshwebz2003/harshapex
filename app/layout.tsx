@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import './globals.css';
 import LenisProvider from '@/components/LenisProvider';
-import CustomCursor from '@/components/CustomCursor';
 import GlobalBackground from '@/components/GlobalBackground';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { Analytics } from '@vercel/analytics/next';
@@ -485,7 +484,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider>
           <LenisProvider>
             <GlobalBackground />
-            <CustomCursor />
             {children}
           </LenisProvider>
         </ThemeProvider>
