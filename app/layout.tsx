@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import './globals.css';
 import LenisProvider from '@/components/LenisProvider';
-import GlobalBackground from '@/components/GlobalBackground';
-import { ThemeProvider } from '@/components/ThemeProvider';
 import { Analytics } from '@vercel/analytics/next';
 
 const magoa = localFont({
@@ -480,13 +478,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body className={`${magoa.variable} bg-transparent text-white antialiased overflow-x-hidden w-full max-w-full min-h-screen transition-colors duration-500`}>
-        <ThemeProvider>
+      <body className={`${magoa.variable} bg-[#EFECE6] text-[#161514] antialiased overflow-x-hidden w-full max-w-full min-h-screen transition-colors duration-500`}>
           <LenisProvider>
-            <GlobalBackground />
             {children}
           </LenisProvider>
-        </ThemeProvider>
         <Analytics />
       </body>
     </html>
