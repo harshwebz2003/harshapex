@@ -1,8 +1,8 @@
 'use client';
 
 import Image from 'next/image';
-import { useRef, useState } from 'react';
-import { Arrow, Magnetic, SiteFooter, SiteNav, useEditorialMotion } from './Chrome';
+import { useEffect, useRef, useState } from 'react';
+import { Arrow, CursorLabel, Magnetic, SiteFooter, SiteNav, useEditorialMotion } from './Chrome';
 import { clients, EMAIL, faqs, PHONE, products, services, steps, WA, wa, work } from './data';
 
 function Label({ children, light }: { children: React.ReactNode; light?: boolean }) {
@@ -13,6 +13,31 @@ function Label({ children, light }: { children: React.ReactNode; light?: boolean
   );
 }
 
+function HeroVideo() {
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    if (conn?.saveData) return;
+    v.src = window.innerWidth < 900 ? '/visuals/hero-reel-720.mp4' : '/visuals/hero-reel.mp4';
+    v.play().catch(() => {});
+  }, []);
+  return (
+    <video
+      ref={ref}
+      className="absolute inset-0 h-full w-full object-cover object-[60%_50%] opacity-0 transition-opacity duration-[1.5s]"
+      poster="/visuals/hero-studio.webp"
+      muted
+      loop
+      playsInline
+      preload="none"
+      aria-hidden
+      onPlaying={(e) => (e.currentTarget.style.opacity = '1')}
+    />
+  );
+}
+
 export default function EditorialHome() {
   const root = useRef<HTMLDivElement>(null);
   useEditorialMotion(root);
@@ -20,39 +45,39 @@ export default function EditorialHome() {
 
   return (
     <div ref={root} className="ed relative z-10 bg-[#EFECE6] text-[#161514]">
-      <SiteNav />
+      <SiteNav overDark />
+      <CursorLabel />
+      <div aria-hidden className="ed-grain" />
 
       <main id="main">
-        {/* ——— HERO ——— */}
-        <section className="pt-28 sm:pt-36" aria-labelledby="hero-title">
-          <div className="mx-auto max-w-[1440px] px-5 sm:px-10">
-            <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
-              <Label>Web design & software studio — Galle, Sri Lanka</Label>
-              <p data-fade className="ed-sans text-[13px] text-[#6b665f] lg:text-right">Est. Galle · Clients in Sri Lanka & the UAE</p>
+        {/* ——— HERO (cinematic, full-bleed) ——— */}
+        <section data-hero className="relative h-[100svh] min-h-[600px] overflow-hidden bg-[#0e0d0c] text-[#EFECE6]" aria-labelledby="hero-title">
+          <div data-hero-img className="absolute inset-0 will-change-transform">
+            <Image src="/visuals/hero-studio.webp" alt="Harsh Apex website design on a desktop monitor and phone in a sunlit stone studio" fill priority sizes="100vw" className="object-cover object-[60%_50%]" />
+            <HeroVideo />
+          </div>
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(14,13,12,.55)_0%,rgba(14,13,12,.1)_35%,rgba(14,13,12,.35)_60%,rgba(14,13,12,.92)_100%)]" />
+          <div className="absolute inset-0 [background:radial-gradient(ellipse_at_center,transparent_45%,rgba(0,0,0,.55)_100%)]" />
+          <div data-hero-copy className="relative h-full mx-auto max-w-[1440px] px-5 sm:px-10 flex flex-col justify-end pb-10 sm:pb-14">
+            <div className="flex items-center justify-between ed-sans text-[12px] uppercase tracking-[0.18em] text-white/70">
+              <span className="flex items-center gap-3"><span className="h-px w-8 bg-white/50" />Web design & software studio</span>
+              <span className="hidden sm:inline">Galle, Sri Lanka — 6.03° N</span>
             </div>
-            <h1 id="hero-title" data-split className="ed-serif mt-6 text-[15.5vw] sm:text-[12vw] lg:text-[10.4vw] leading-[0.88] tracking-[-0.035em]">
-              Digital craft <br className="hidden sm:block" />for <em>ambitious</em> brands.
+            <h1 id="hero-title" data-split className="ed-serif mt-5 text-[15vw] sm:text-[12.5vw] lg:text-[11vw] leading-[0.86] tracking-[-0.04em]">
+              Digital craft <br />for <em>ambitious</em> brands.
             </h1>
-            <div className="mt-10 sm:mt-14 grid lg:grid-cols-12 gap-8 items-end">
-              <p data-fade className="lg:col-span-5 lg:col-start-7 ed-sans text-[17px] sm:text-[19px] leading-relaxed text-[#3d3a36]">
-                Harsh Apex designs and builds premium websites, online stores, POS, ERP and AI automation for businesses that want to look world-class and work smarter.
+            <div className="mt-8 sm:mt-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-t border-white/20 pt-6">
+              <p className="ed-sans max-w-xl text-[16px] sm:text-[18px] leading-relaxed text-white/80">
+                Premium websites, online stores, POS, ERP and AI automation — designed and built for businesses that want to look world-class.
               </p>
-              <div data-fade className="lg:col-span-6 lg:row-start-1 flex flex-wrap gap-3">
-                <Magnetic href="#contact" className="items-center gap-2 rounded-full bg-[#161514] text-[#EFECE6] px-7 py-4 ed-sans text-[15px] hover:bg-[#3a3734] transition-colors">
+              <div className="flex flex-wrap gap-3">
+                <Magnetic href="#contact" className="items-center gap-2 rounded-full bg-[#EFECE6] text-[#161514] px-7 py-4 ed-sans text-[15px] hover:bg-white transition-colors">
                   Start a project <Arrow />
                 </Magnetic>
-                <Magnetic href="#work" className="items-center gap-2 rounded-full border border-[#161514]/25 px-7 py-4 ed-sans text-[15px] hover:border-[#161514] transition-colors">
+                <Magnetic href="#work" className="items-center gap-2 rounded-full border border-white/35 px-7 py-4 ed-sans text-[15px] hover:border-white transition-colors">
                   View our work
                 </Magnetic>
               </div>
-            </div>
-          </div>
-          <div className="mt-14 sm:mt-20 px-3 sm:px-6">
-            <div data-mask className="relative h-[62vh] sm:h-[88vh] overflow-hidden rounded-[6px]">
-              <div data-parallax="8" className="absolute inset-[-10%_0]">
-                <Image src="/visuals/hero-studio.webp" alt="Harsh Apex website design shown on a desktop monitor and phone in a sunlit stone studio" fill priority sizes="100vw" className="object-cover" />
-              </div>
-              <div className="absolute left-4 bottom-4 sm:left-8 sm:bottom-8 ed-sans text-[13px] text-[#161514] bg-[#EFECE6]/85 backdrop-blur px-4 py-2 rounded-full">Scroll to explore ↓</div>
             </div>
           </div>
         </section>
@@ -90,7 +115,7 @@ export default function EditorialHome() {
           <div className="grid lg:grid-cols-12 gap-10">
             <div className="lg:col-span-3"><Label>The studio</Label></div>
             <div className="lg:col-span-9">
-              <p data-split className="ed-serif text-[9vw] sm:text-6xl lg:text-[5.2vw] leading-[1.02] tracking-[-0.025em]">
+              <p data-scrub className="ed-serif text-[9vw] sm:text-6xl lg:text-[5.2vw] leading-[1.02] tracking-[-0.025em]">
                 We are a small, senior studio. We hand-code every website and system — <em>no templates</em> — so your business looks premium and works beautifully.
               </p>
               <div data-fade className="mt-14 grid grid-cols-3 gap-6 border-t border-[#161514]/15 pt-8 max-w-3xl">
@@ -167,10 +192,10 @@ export default function EditorialHome() {
                   'col-span-12 sm:col-span-7 sm:mt-24',
                 ][i % 5];
                 return (
-                  <a key={w.url} href={w.url} target="_blank" rel="noopener noreferrer" className={`group block ${layout}`} aria-label={`${w.name} — visit live site`}>
+                  <a key={w.url} href={w.url} target="_blank" rel="noopener noreferrer" data-cursor className={`group block ${layout}`} aria-label={`${w.name} — visit live site`}>
                     <div data-mask className={`relative overflow-hidden rounded-[4px] bg-[#2a2826] ${i % 5 === 0 ? 'aspect-[16/8]' : 'aspect-[4/3]'}`}>
                       <Image src={w.img} alt={`${w.name} website designed by Harsh Apex`} fill loading="lazy" sizes={i % 5 === 0 ? '100vw' : '(max-width:640px) 100vw, 55vw'} className="object-cover object-top transition-transform duration-[1.2s] ease-[cubic-bezier(.2,.7,.2,1)] group-hover:scale-[1.05]" />
-                      <span className="absolute right-4 top-4 h-14 w-14 rounded-full bg-[#EFECE6] text-[#161514] flex items-center justify-center scale-0 group-hover:scale-100 group-focus-visible:scale-100 transition-transform duration-500"><Arrow /></span>
+                      <span className="md:hidden absolute right-4 top-4 h-12 w-12 rounded-full bg-[#EFECE6] text-[#161514] flex items-center justify-center"><Arrow /></span>
                     </div>
                     <div className="mt-5 flex items-baseline justify-between gap-4 border-b border-white/15 pb-4">
                       <h3 className="ed-serif text-3xl sm:text-4xl">{w.name}</h3>
