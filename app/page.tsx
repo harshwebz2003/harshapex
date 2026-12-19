@@ -22,7 +22,6 @@ import CTA from '@/components/sections/CTA';
 import Footer from '@/components/sections/Footer';
 import WhatsAppButton from '@/components/sections/WhatsAppButton';
 import PosAdSection from '@/components/sections/PosAdSection';
-import PosPromoAd from '@/components/sections/PosPromoAd';
 
 const LoadingScreen = dynamic(() => import('@/components/sections/LoadingScreen'), { ssr: false });
 
@@ -86,9 +85,6 @@ export default function HomePage() {
 
         {/* 17. Footer */}
         <Footer />
-
-        {/* Floating POS Promo Ad (Interactive Docked Card) */}
-        <PosPromoAd />
 
         {/* Floating WhatsApp Quick Action Button */}
         <WhatsAppButton />
