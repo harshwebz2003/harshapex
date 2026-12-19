@@ -586,8 +586,8 @@ html.light #trusted span {
 .ed-prose a { text-decoration: underline; text-underline-offset: 3px; }
 .ed-prose [class*="text-xs"], .ed-prose [class*="sm:text-sm"] { font-size: 15px !important; }
 .ed-prose .font-mono { font-family: inherit !important; }
-.ed-grain { position: fixed; inset: -50%; z-index: 80; pointer-events: none; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation: edGrain 1s steps(4) infinite; }
-@keyframes edGrain { 0%{transform:translate(0,0)} 25%{transform:translate(-3%,2%)} 50%{transform:translate(2%,-3%)} 75%{transform:translate(-2%,-1%)} 100%{transform:translate(1%,3%)} }
+.ed-grain { position: fixed; inset: 0; z-index: 80; pointer-events: none; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation: edGrain 1s steps(4) infinite; }
+@keyframes edGrain { 0%{background-position:0 0} 25%{background-position:-40px 30px} 50%{background-position:30px -45px} 75%{background-position:-25px -15px} 100%{background-position:15px 45px} }
 .ed-cursor .ed-cursor-dot { transform: translate(-50%,-50%) scale(0); transition: transform .45s cubic-bezier(.2,.7,.2,1); }
 .ed-cursor[data-on="1"] .ed-cursor-dot { transform: translate(-50%,-50%) scale(1); }
 @media (prefers-reduced-motion: reduce) { .ed-grain { animation: none; } }

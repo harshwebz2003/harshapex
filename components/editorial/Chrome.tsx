@@ -303,9 +303,9 @@ export function SiteFooter() {
 
         <div className="ft-line mt-16 h-px w-full bg-white/20 origin-left" />
 
-        <div aria-hidden className="ft-word ed-serif mt-6 sm:mt-10 text-[21vw] leading-[0.8] tracking-[-0.05em] whitespace-nowrap select-none text-center overflow-hidden pb-[0.06em]">
+        <div aria-hidden className="ft-word ed-serif mt-6 sm:mt-10 text-[17.5vw] leading-[0.85] tracking-[-0.045em] whitespace-nowrap select-none text-center overflow-y-clip overflow-x-visible pb-[0.08em] pr-[0.06em]">
           {word.map((c, i) => (
-            <span key={i} className={`ft-letter inline-block ${i >= 6 ? 'italic bg-gradient-to-r from-[#5DBB46] via-[#7cc7a0] to-[#1D6FE0] bg-clip-text text-transparent pr-[0.02em]' : ''}`}>
+            <span key={i} className={`ft-letter inline-block ${i >= 6 ? 'italic bg-gradient-to-r from-[#5DBB46] via-[#7cc7a0] to-[#1D6FE0] bg-clip-text text-transparent pr-[0.08em] -mr-[0.06em]' : ''}`}>
               {c === ' ' ? '\u00A0' : c}
             </span>
           ))}
