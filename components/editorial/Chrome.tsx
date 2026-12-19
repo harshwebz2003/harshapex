@@ -233,8 +233,9 @@ export function SiteFooter() {
       <div aria-hidden className="pointer-events-none absolute -bottom-40 left-1/2 -translate-x-1/2 h-[60vh] w-[110vw] rounded-[50%] opacity-40 blur-[120px] [background:radial-gradient(ellipse_at_center,#1D6FE0_0%,#5DBB46_45%,transparent_72%)] ft-glow" />
 
       {/* marquee band */}
-      <Link href="/#contact" className="group block border-y border-white/10 py-6 sm:py-8 overflow-hidden" aria-label="Start a project with Harsh Apex">
-        <div className="flex w-max animate-marquee motion-reduce:animate-none group-hover:[animation-play-state:paused]">
+      <Link href="/#contact" className="group relative block border-y border-white/10 py-6 sm:py-8 overflow-hidden" aria-label="Start a project with Harsh Apex">
+        <Image src="/media/backgrounds/03-wide-banner-alternate.webp" alt="" fill loading="lazy" sizes="100vw" className="object-cover opacity-50 pointer-events-none" />
+        <div className="relative flex w-max animate-marquee motion-reduce:animate-none group-hover:[animation-play-state:paused]">
           {[0, 1].map((k) => (
             <div key={k} aria-hidden={k === 1} className="flex shrink-0 items-center">
               {["Let's build something great", 'Websites', 'POS', 'ERP', 'AI automation', 'Branding'].map((t, i) => (

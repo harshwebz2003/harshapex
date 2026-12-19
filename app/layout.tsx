@@ -97,10 +97,10 @@ export const metadata: Metadata = {
       'Stop paying monthly software subscriptions. We engineer custom POS systems, high-speed websites, ERPs, and mobile apps with 100% custom code ownership. Explore live systems now!',
     images: [
       {
-        url: 'https://harshapex.com.lk/logo.png',
+        url: 'https://harshapex.com.lk/media/social/01-og-harsh-apex.png',
         width: 1200,
         height: 630,
-        alt: 'Harsh Apex Digital Solutions - Websites, POS & Custom Software — Sri Lanka',
+        alt: 'Harsh Apex Digital Solutions — Web, POS, ERP and AI',
         type: 'image/png',
       },
     ],
@@ -110,7 +110,7 @@ export const metadata: Metadata = {
     title: 'Harsh Apex | Websites, POS & Custom Software — Sri Lanka',
     description:
       'High-performance websites, custom POS billing platforms, ERP software, and AI automations. 25+ projects delivered in Sri Lanka and the UAE.',
-    images: ['https://harshapex.com.lk/logo.png'],
+    images: [{ url: 'https://harshapex.com.lk/media/social/01-og-harsh-apex.png', width: 1200, height: 630, alt: 'Harsh Apex Digital Solutions — Web, POS, ERP and AI' }],
     creator: '@harsh.apex',
     site: '@harsh.apex',
   },

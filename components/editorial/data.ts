@@ -36,51 +36,51 @@ export const brands = [
 
 /** Real client screenshots — portfolio case studies */
 export const work = [
-  { name: 'TONDEL.LK', type: 'E-commerce · Electronics marketplace', year: '2026', img: '/clients/tondel.jpg', url: 'https://tondel.lk' },
-  { name: 'Petrocon', type: 'Corporate · Oil & gas, UAE', year: '2026', img: '/clients/petrocon.jpg', url: 'https://www.petrocon.ae' },
-  { name: 'Paintzone.lk', type: 'E-commerce · Paint & hardware', year: '2026', img: '/clients/paintzone.jpg', url: 'https://paintzone.lk' },
-  { name: 'Sri Lanka Bike Rentals', type: 'Website + booking system', year: '2026', img: '/clients/slbr.jpg', url: 'https://srilankabikerentals.lk' },
-  { name: 'RD Computers', type: 'E-commerce · Computer store', year: '2026', img: '/clients/rdcomputers.jpg', url: 'https://rdcomputers.lk' },
-  { name: 'Pak Arab Manpower', type: 'Corporate · Abu Dhabi', year: '2026', img: '/clients/pakarab.jpg', url: 'https://pakarabmanpowersupply.ae' },
-  { name: 'C.NET Holdings', type: 'Corporate · Holding company', year: '2026', img: '/clients/cnet.jpg', url: 'https://www.cnet-holdings.com' },
-  { name: 'Anu Villa Unawatuna', type: 'Hospitality · Luxury villa', year: '2025', img: '/projects/Anu Villa Unawatuna.png', url: 'https://www.msaanuvilla.com/' },
-  { name: 'Kekulama Eco Cabana', type: 'Hospitality · Eco resort', year: '2025', img: '/projects/Kekulama Eco Cabana.jpg', url: 'https://www.kekulamaecocabanagalle.com/' },
-  { name: 'Tilnogz Photography', type: 'Portfolio · Photography', year: '2025', img: '/projects/Tilnogz Photography.png', url: 'https://www.tilnogzphotography.com.lk/' },
+  { name: 'TONDEL.LK', type: 'E-commerce · Electronics marketplace', year: '2026', img: '/media/portfolio/tondel.webp', url: 'https://tondel.lk' },
+  { name: 'Petrocon', type: 'Corporate · Oil & gas, UAE', year: '2026', img: '/media/portfolio/petrocon.webp', url: 'https://www.petrocon.ae' },
+  { name: 'Paintzone.lk', type: 'E-commerce · Paint & hardware', year: '2026', img: '/media/portfolio/paintzone.webp', url: 'https://paintzone.lk' },
+  { name: 'Sri Lanka Bike Rentals', type: 'Website + booking system', year: '2026', img: '/media/portfolio/sri-lanka-bike-rentals.webp', url: 'https://srilankabikerentals.lk' },
+  { name: 'RD Computers', type: 'E-commerce · Computer store', year: '2026', img: '/media/portfolio/rd-computers.webp', url: 'https://rdcomputers.lk' },
+  { name: 'Pak Arab Manpower', type: 'Corporate · Abu Dhabi', year: '2026', img: '/media/portfolio/pak-arab.webp', url: 'https://pakarabmanpowersupply.ae' },
+  { name: 'C.NET Holdings', type: 'Corporate · Holding company', year: '2026', img: '/media/portfolio/cnet.webp', url: 'https://www.cnet-holdings.com' },
+  { name: 'Anu Villa Unawatuna', type: 'Hospitality · Luxury villa', year: '2025', img: '/media/portfolio/anu-villa.webp', url: 'https://www.msaanuvilla.com/' },
+  { name: 'Kekulama Eco Cabana', type: 'Hospitality · Eco resort', year: '2025', img: '/media/portfolio/kekulama.webp', url: 'https://www.kekulamaecocabanagalle.com/' },
+  { name: 'Tilnogz Photography', type: 'Portfolio · Photography', year: '2025', img: '/media/portfolio/tilnogz.webp', url: 'https://www.tilnogzphotography.com.lk/' },
 ];
 
 /** Service chapters — custom generated visuals */
 export const services = [
   {
-    n: '01', id: 'ecommerce', t: 'Websites & E-Commerce', img: '/visuals/ecommerce.webp',
+    n: '01', id: 'ecommerce', t: 'Websites & E-Commerce', img: '/media/services/01-websites-ecommerce.webp',
     d: 'Fast, mobile-first business websites and online stores that look premium and turn visitors into WhatsApp enquiries and orders.',
     tags: ['Business websites', 'Online stores', 'Payment gateways', 'SEO & Google'],
   },
   {
-    n: '02', id: 'pos', t: 'POS & Billing Systems', img: '/visuals/pos-system.webp',
+    n: '02', id: 'pos', t: 'POS & Billing Systems', img: '/media/services/02-pos-billing.webp',
     d: 'Billing, barcode scanning, thermal receipts, stock and daily sales reports — on PC, tablet and phone, built around how your shop works.',
     tags: ['Barcode & thermal print', 'Stock control', 'Multi-branch', 'Offline / online sync'],
   },
   {
-    n: '03', id: 'erp', t: 'ERP & Business Software', img: '/visuals/erp-dashboard.webp',
+    n: '03', id: 'erp', t: 'ERP & Business Software', img: '/media/services/03-erp-business-software.webp',
     d: 'Inventory, staff, payroll, bookings, purchasing and profit & loss in one dashboard — so you can run the business from anywhere.',
     tags: ['Inventory', 'HR & payroll', 'Bookings', 'Accounting reports'],
   },
   {
-    n: '04', id: 'ai', t: 'AI & WhatsApp Automation', img: '/visuals/ai-automation.webp',
+    n: '04', id: 'ai', t: 'AI & WhatsApp Automation', img: '/media/services/04-ai-whatsapp-automation.webp',
     d: 'AI chatbots, automatic order and payment alerts, and CRM sync that answer customers 24/7 and save hours every week.',
     tags: ['AI chatbots', 'WhatsApp alerts', 'CRM sync', 'Workflows'],
   },
   {
-    n: '05', id: 'brand', t: 'Branding & Graphic Design', img: '/visuals/brand-design.webp',
+    n: '05', id: 'brand', t: 'Branding & Graphic Design', img: '/media/services/05-branding-graphic-design.webp',
     d: 'Logos, colour systems, typography and social media design that give your business one confident, consistent identity.',
     tags: ['Logo & identity', 'Brand guidelines', 'Social media', 'Print'],
   },
 ];
 
 export const products = [
-  { t: 'Smart Business Suite', s: 'POS & billing, real-time multi-branch stock, CRM, automated finance & P&L reports, AI chatbot and WhatsApp notifications.', live: 'https://saas.harshapex.com.lk/login' },
-  { t: 'Device & iPhone POS', s: 'IMEI & serial tracking, battery-health logging, trade-ins & buyback, warranty cards and technician repair job sheets.' },
-  { t: 'Service & Laundry System', s: 'Order intake, pickup & delivery scheduling, WhatsApp status alerts, garment tagging, driver settlements and loyalty points.' },
+  { t: 'Smart Business Suite', img: '/media/products/01-smart-business-suite.webp', s: 'POS & billing, real-time multi-branch stock, CRM, automated finance & P&L reports, AI chatbot and WhatsApp notifications.', live: 'https://saas.harshapex.com.lk/login' },
+  { t: 'Device & iPhone POS', img: '/media/products/02-device-iphone-pos.webp', s: 'IMEI & serial tracking, battery-health logging, trade-ins & buyback, warranty cards and technician repair job sheets.' },
+  { t: 'Service & Laundry System', img: '/media/products/03-service-laundry-system.webp', s: 'Order intake, pickup & delivery scheduling, WhatsApp status alerts, garment tagging, driver settlements and loyalty points.' },
 ];
 
 export const steps = [

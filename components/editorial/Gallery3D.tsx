@@ -62,6 +62,9 @@ export default function Gallery3D() {
     <section ref={root} aria-labelledby="g3-title" className="relative h-[520vh] bg-[#0e0d0c] text-[#EFECE6]">
       <div className="sticky top-0 h-[100svh] overflow-hidden [perspective:900px] sm:[perspective:1100px]">
         <div aria-hidden className="absolute inset-0 [background:radial-gradient(ellipse_at_center,rgba(29,111,224,.16)_0%,rgba(93,187,70,.06)_35%,transparent_70%)]" />
+        <div aria-hidden className="absolute inset-0 opacity-60">
+          <Image src="/media/backgrounds/01-hero-background.webp" alt="" fill loading="lazy" sizes="100vw" className="object-cover" />
+        </div>
         <div aria-hidden className="ed-stars absolute inset-0 opacity-40" />
 
         <div className="g3-intro absolute inset-0 flex flex-col items-center justify-center text-center px-6 z-10 pointer-events-none">

@@ -83,6 +83,11 @@ export default function EditorialHome() {
                   </div>
                 ))}
               </div>
+              <div data-mask className="relative mt-14 sm:mt-20 aspect-[16/9] overflow-hidden rounded-[4px] bg-[#d9d4cb]">
+                <div data-parallax="6" className="absolute inset-[-8%_0]">
+                  <Image src="/media/services/07-web-design-alternate.webp" alt="Website designed by Harsh Apex shown on a desktop monitor and phone" fill loading="lazy" sizes="(max-width:1024px) 100vw, 72vw" className="object-cover" />
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -175,13 +180,19 @@ export default function EditorialHome() {
               <Label>Ready-made software</Label>
               <h2 id="products-title" data-split className="ed-serif mt-5 text-6xl sm:text-7xl leading-[0.92] tracking-[-0.03em]">Systems that run your <em>shop</em></h2>
               <p data-fade className="ed-sans mt-6 text-[#3d3a36] text-[16px] leading-relaxed">Battle-tested platforms we customise, install and support for your business.</p>
+              <div data-fade className="relative mt-10 aspect-[4/3] max-w-[420px] overflow-hidden rounded-[4px] bg-[#d9d4cb] hidden lg:block">
+                <Image src="/media/services/06-custom-saas-development.webp" alt="Custom SaaS and web app development illustration" fill loading="lazy" sizes="420px" className="object-cover" />
+              </div>
             </div>
             <div className="lg:col-span-7 lg:col-start-6 divide-y divide-[#161514]/15 border-y border-[#161514]/15">
               {products.map((p, i) => (
-                <div key={p.t} data-fade className="py-8 sm:py-10 grid sm:grid-cols-12 gap-4 group">
-                  <div className="sm:col-span-1 ed-sans text-[13px] text-[#6b665f] pt-2">0{i + 1}</div>
-                  <div className="sm:col-span-11">
-                    <h3 className="ed-serif text-4xl sm:text-5xl tracking-[-0.02em] group-hover:italic transition-all">{p.t}</h3>
+                <div key={p.t} data-fade className="py-8 sm:py-10 grid sm:grid-cols-12 gap-5 sm:gap-6 group">
+                  <div className="sm:col-span-5 relative aspect-[4/3] overflow-hidden rounded-[4px] bg-[#d9d4cb]">
+                    <Image src={p.img} alt={`${p.t} — illustrative interface`} fill loading="lazy" sizes="(max-width:640px) 100vw, (max-width:1024px) 40vw, 300px" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+                  </div>
+                  <div className="sm:col-span-7">
+                    <div className="ed-sans text-[13px] text-[#6b665f]">0{i + 1}</div>
+                    <h3 className="ed-serif mt-2 text-4xl lg:text-[2.6rem] tracking-[-0.02em] group-hover:italic transition-all">{p.t}</h3>
                     <p className="ed-sans mt-3 text-[#3d3a36] leading-relaxed max-w-xl">{p.s}</p>
                     <div className="mt-6 flex flex-wrap gap-3 ed-sans text-[14px]">
                       {p.live && (
@@ -261,7 +272,13 @@ export default function EditorialHome() {
 
         {/* ——— CONTACT ——— */}
         <section id="contact" className="scroll-mt-20 px-3 sm:px-6 pb-3 sm:pb-6" aria-labelledby="contact-title">
-          <div className="mx-auto max-w-[1440px] rounded-[6px] bg-[#D9D3C7] px-5 sm:px-12 py-16 sm:py-24 grid lg:grid-cols-12 gap-12">
+          <div className="relative mx-auto max-w-[1440px] h-28 sm:h-40 lg:h-48 overflow-hidden rounded-t-[6px] bg-[#0e0d0c]">
+            <div data-parallax="10" className="absolute inset-[-15%_0]">
+              <Image src="/media/backgrounds/02-contact-background.webp" alt="" fill loading="lazy" sizes="100vw" className="object-cover" />
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#0e0d0c]/30" />
+          </div>
+          <div className="mx-auto max-w-[1440px] rounded-b-[6px] bg-[#D9D3C7] px-5 sm:px-12 py-16 sm:py-24 grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-6">
               <Label>Contact</Label>
               <h2 id="contact-title" data-split className="ed-serif mt-5 text-[14vw] sm:text-8xl lg:text-[7vw] leading-[0.88] tracking-[-0.035em]">Let&apos;s build <em>together</em></h2>
