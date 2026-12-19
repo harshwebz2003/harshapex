@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import PolicyLayout from '@/components/PolicyLayout';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/return-policy' },
   title: 'Refund Policy | Harsh Apex Digital Solutions',
   description:
     'Official Refund & Cancellation Policy for Harsh Apex Digital Solutions (harshapex.com.lk). Learn about service cancellations, refund eligibility, and processing timelines.',

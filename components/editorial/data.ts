@@ -91,6 +91,8 @@ export const steps = [
 ];
 
 export const faqs = [
+  { q: 'What does Harsh Apex Digital Solutions do?', a: 'Harsh Apex is a web design and software studio in Galle, Sri Lanka. We build business websites and online stores, POS and billing systems, ERP business software, AI and WhatsApp automation, and branding for businesses in Sri Lanka and the UAE.' },
+  { q: 'Where is Harsh Apex located?', a: `We are based in Galle, Sri Lanka, and work with clients across Sri Lanka and in the UAE. Reach us on WhatsApp at ${PHONE} or by email at ${EMAIL}.` },
   { q: 'How much does a website or system cost?', a: 'Every project is different, so we quote after understanding what you need. Contact us on WhatsApp for a free quote — it usually takes one short chat.' },
   { q: 'How long does a project take?', a: 'Most business websites are ready in 1–3 weeks. POS, ERP and custom systems depend on the features you need.' },
   { q: 'Do you handle domain, hosting and email?', a: 'Yes. We register your domain, set up hosting and business email, and connect Google Business Profile and Search Console.' },

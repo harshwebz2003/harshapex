@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import PolicyLayout from '@/components/PolicyLayout';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terms-and-conditions' },
   title: 'Terms and Conditions | Harsh Apex Digital Solutions',
   description:
     'Official Business Terms and Conditions for Harsh Apex Digital Solutions (harshapex.com.lk). Governs website usage, orders, digital service delivery, and payments with PayHere compliance.',

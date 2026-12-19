@@ -1,25 +1,12 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from 'next';
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
+      { userAgent: '*', allow: '/', disallow: ['/admin.html'] },
+      // Allow AI answer engines to read and cite the site (AEO / GEO)
       {
-        userAgent: '*',
-        allow: '/',
-      },
-      // Explicitly empower AI Answer Engines for AEO/GEO citations (Perplexity, ChatGPT, Claude, Gemini)
-      {
-        userAgent: [
-          'GPTBot',
-          'ChatGPT-User',
-          'PerplexityBot',
-          'Claude-Web',
-          'ClaudeBot',
-          'Google-Extended',
-          'Applebot',
-          'Bingbot',
-          'Googlebot',
-        ],
+        userAgent: ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'],
         allow: '/',
       },
     ],

@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import PolicyLayout from '@/components/PolicyLayout';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy-policy' },
   title: 'Privacy Policy | Harsh Apex Digital Solutions',
   description:
     'Official Privacy Policy for Harsh Apex Digital Solutions (harshapex.com.lk). How we collect, use, and protect your personal information with PayHere compliance.',
