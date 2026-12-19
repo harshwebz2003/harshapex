@@ -265,11 +265,7 @@ export default function CTA() {
                   onChange={(e) => setForm({ ...form, budget: e.target.value })}
                   className="w-full pt-6 pb-3 px-4 bg-[#1A1630] border border-[#B8C0FF]/15 rounded-xl sm:rounded-2xl text-white text-base outline-none focus:border-[#6DD5C4]/60 transition-colors appearance-none font-light"
                 >
-                  <option value="" className="bg-[#1A1630]">Flexible / Let&apos;s discuss budget</option>
-                  <option value="budget-starter" className="bg-[#1A1630]">Budget Friendly (Under LKR 25,000)</option>
-                  <option value="standard" className="bg-[#1A1630]">Standard (LKR 25,000 – 60,000)</option>
-                  <option value="professional" className="bg-[#1A1630]">Professional (LKR 60,000 – 150,000)</option>
-                  <option value="enterprise" className="bg-[#1A1630]">Enterprise / Complete Suite (LKR 150,000+)</option>
+                  <option value="" className="bg-[#1A1630]">Contact for prices / Let&apos;s discuss</option>
                 </select>
               </div>
 

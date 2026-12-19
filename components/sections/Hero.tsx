@@ -187,7 +187,6 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
         {
           opacity: 0,
           y: -40,
-          filter: 'blur(6px)',
           ease: 'none',
           scrollTrigger: {
             trigger: containerRef.current,
@@ -212,7 +211,7 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
   return (
     <section
       ref={containerRef}
-      className="relative min-h-[90vh] md:min-h-screen flex flex-col items-center justify-center overflow-hidden bg-[#0D0B1A] [.light_&]:bg-[#1A1A1A] w-full z-10"
+      className="relative min-h-[100svh] md:min-h-screen flex flex-col items-center justify-center overflow-hidden bg-[#0D0B1A] [.light_&]:bg-[#1A1A1A] w-full z-10"
     >
       {/* Canvas blobs (Desktop only) */}
       <canvas ref={canvasRef} className="absolute inset-0 w-full h-full pointer-events-none hidden md:block" />
@@ -225,7 +224,7 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
         muted
         playsInline
         preload="metadata"
-        className="hero-video-bg"
+        className="hero-video-bg hidden md:block !opacity-[0.12]"
       >
         <source src={videoSrc} type="video/mp4" />
       </video>
@@ -255,7 +254,7 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
         {/* Headline */}
         <h1
           ref={headlineRef}
-          className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-[1.1] sm:leading-[1.05] tracking-[-0.03em] text-white mb-6 sm:mb-8 font-display break-words"
+          className="text-[2.6rem] sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-[1.1] sm:leading-[1.05] tracking-[-0.03em] text-white mb-6 sm:mb-8 font-display break-words"
         >
           {words.map((word, i) => (
             <span
@@ -305,8 +304,8 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
         <div className="mt-12 sm:mt-16 md:mt-20 flex flex-wrap justify-center gap-8 sm:gap-12 md:gap-20">
           {[
             { num: '25+', label: 'Projects Delivered' },
-            { num: '3+', label: 'Years Experience' },
-            { num: '3+', label: 'Global Countries' },
+            { num: '2+', label: 'Years Experience' },
+            { num: 'LK & UAE', label: 'Clients Served' },
           ].map((stat) => (
             <div key={stat.label} className="hero-stat text-center opacity-0">
               <div

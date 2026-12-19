@@ -66,38 +66,6 @@ const flagshipProducts: Product[] = [
     accentColor: '#FF8C38',
   },
   {
-    id: 'universal-pos',
-    badge: 'NEW SAAS • RS. 2,500/MO',
-    badgeColor: {
-      bg: 'bg-[#6DD5C4]/15',
-      border: 'border-[#6DD5C4]/40',
-      text: 'text-[#6DD5C4]',
-      glow: 'rgba(109, 213, 196, 0.25)',
-    },
-    title: 'Harsh Apex POS — Retail Billing System',
-    tagline: 'Smart Billing & Real-Time Inventory for Sri Lankan Retailers',
-    highlights: [
-      '1-Click Rapid Checkout & Barcode Scanner',
-      'Custom Barcode & Product Label Generation',
-      'Direct Thermal Receipt & Invoice Printing',
-      'Daily Sales, Top-Sellers & P&L Profit Analytics',
-      'Multi-User Roles & Shift Cash Audits',
-      'Cloud Database with Multi-Device Mobile & PC Access',
-    ],
-    primaryAction: {
-      label: 'Explore POS SaaS (Rs. 2,500/mo)',
-      href: '/pos',
-      external: false,
-      isGradient: true,
-    },
-    secondaryAction: {
-      label: '7-Day Free Trial',
-      href: 'https://wa.me/94770663154?text=Hi%20Harsh%20Apex,%20I%20would%20like%20to%20start%20the%207-day%20free%20trial%20of%20Harsh%20Apex%20POS.',
-      external: true,
-    },
-    accentColor: '#6DD5C4',
-  },
-  {
     id: 'device-pos',
     badge: 'ELECTRONICS & IMEI',
     badgeColor: {

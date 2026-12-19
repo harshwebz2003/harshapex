@@ -16,11 +16,11 @@ const magoa = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL('https://harshapex.com.lk'),
   title: {
-    default: 'Harsh Apex | #1 Digital Solutions, Software & Web Design Agency Sri Lanka • POS & SaaS',
+    default: 'Harsh Apex | Digital Solutions, Software & Web Design Agency in Sri Lanka',
     template: '%s | Harsh Apex Digital Solutions',
   },
   description:
-    'Harsh Apex Digital Solutions is Sri Lanka’s premier software & digital systems agency. We engineer high-performance websites, custom POS billing systems, ERP software, mobile apps, and AI automation. 25+ projects delivered globally. Zero monthly fees. Get your free demo today!',
+    'Harsh Apex Digital Solutions is Sri Lanka’s premier software & digital systems agency. We engineer high-performance websites, custom POS billing systems, ERP software, mobile apps, and AI automation. 25+ projects delivered globally. Get your free demo today!',
   keywords: [
     // Core Web & Agency Keywords
     'website designing and developing',
@@ -52,9 +52,7 @@ export const metadata: Metadata = {
     'grocery POS software barcode',
     'retail POS software with barcode',
     'thermal receipt printer POS Sri Lanka',
-    'Rs 2500 POS software Sri Lanka',
     'offline billing software Sri Lanka',
-    'point of sale software price Sri Lanka',
     'Sinhala POS system',
     'කඩේ POS සිස්ටම්',
     'inventory management software Sri Lanka',
@@ -97,7 +95,7 @@ export const metadata: Metadata = {
     alternateLocale: ['si_LK'],
     url: 'https://harshapex.com.lk',
     siteName: 'Harsh Apex Digital Solutions',
-    title: 'Harsh Apex | #1 Digital Systems, POS & Web Development Agency Sri Lanka 🚀',
+    title: 'Harsh Apex | Websites, POS & Custom Software — Sri Lanka',
     description:
       'Stop paying monthly software subscriptions. We engineer custom POS systems, high-speed websites, ERPs, and mobile apps with 100% custom code ownership. Explore live systems now!',
     images: [
@@ -105,16 +103,16 @@ export const metadata: Metadata = {
         url: 'https://harshapex.com.lk/logo.png',
         width: 1200,
         height: 630,
-        alt: 'Harsh Apex Digital Solutions - #1 Digital Systems, POS & Web Development Agency Sri Lanka',
+        alt: 'Harsh Apex Digital Solutions - Websites, POS & Custom Software — Sri Lanka',
         type: 'image/png',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Harsh Apex | #1 Digital Systems, POS & Web Development Agency Sri Lanka 🚀',
+    title: 'Harsh Apex | Websites, POS & Custom Software — Sri Lanka',
     description:
-      'High-performance websites, custom POS billing platforms, ERP software, and AI automations. 25+ successful deployments worldwide. Zero monthly fees.',
+      'High-performance websites, custom POS billing platforms, ERP software, and AI automations. 25+ projects delivered in Sri Lanka and the UAE.',
     images: ['https://harshapex.com.lk/logo.png'],
     creator: '@harsh.apex',
     site: '@harsh.apex',
@@ -147,7 +145,7 @@ export const metadata: Metadata = {
     'DC.title': 'Harsh Apex Digital Solutions',
     'DC.creator': 'Chamilka Harshan',
     'DC.subject': 'Web Design, POS Systems, Custom Software Development, Mobile Apps, Sri Lanka',
-    'DC.description': 'Sri Lanka’s #1 software engineering and digital solutions company.',
+    'DC.description': 'Software engineering and digital solutions company in Galle, Sri Lanka.',
     'DC.publisher': 'Harsh Apex Digital Solutions',
     'DC.coverage': 'Colombo, Galle, Matara, Kandy, Sri Lanka, Worldwide',
     'DC.language': 'en',
@@ -199,7 +197,6 @@ const jsonLd = {
       },
       telephone: '+94770663154',
       email: 'chamilka.ch@gmail.com',
-      priceRange: 'LKR 15,000 – LKR 500,000+',
       currenciesAccepted: 'LKR, USD, EUR, GBP, AUD',
       paymentAccepted: 'Cash, Credit Card, Bank Transfer, Online Payment Gateway, PayHere',
       address: {
@@ -251,14 +248,6 @@ const jsonLd = {
         'https://github.com/chamilka-ch',
         'https://wa.me/94770663154',
       ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        bestRating: '5',
-        worstRating: '1',
-        ratingCount: '25',
-        reviewCount: '25',
-      },
       review: [
         {
           '@type': 'Review',
@@ -307,7 +296,7 @@ const jsonLd = {
               '@type': 'Service',
               name: 'Website Designing and Developing',
               description:
-                'Custom responsive web design, Next.js web applications, e-commerce platforms, and corporate portals optimized for speed and #1 Google rankings.',
+                'Custom responsive web design, Next.js web applications, e-commerce platforms, and corporate portals optimized for speed and strong Google visibility.',
             },
           },
           {
@@ -367,68 +356,14 @@ const jsonLd = {
       description:
         'All-in-one business operating system featuring Point of Sale (POS), real-time stock control, CRM, financial analytics, and 24/7 AI chatbot with zero monthly fees.',
       url: 'https://saas.harshapex.com.lk/login',
-      offers: [
-        {
-          '@type': 'Offer',
-          name: 'Starter Business Suite',
-          price: '49900',
-          priceCurrency: 'LKR',
-          description: 'POS & Billing System, Real-time Inventory, Customer Database, Lifetime Support',
-        },
-        {
-          '@type': 'Offer',
-          name: 'Business Suite (Most Popular)',
-          price: '89900',
-          priceCurrency: 'LKR',
-          description: 'Advanced Inventory, HR & Staff Management, Automated WhatsApp Notifications, Multi-User Roles',
-        },
-        {
-          '@type': 'Offer',
-          name: 'Ultimate Business Suite',
-          price: '149900',
-          priceCurrency: 'LKR',
-          description: 'Complete Suite + Connected E-Commerce Website, 24/7 AI Assistant, VIP Priority Lifetime Support',
-        },
-      ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        ratingCount: '18',
-      },
     },
-    {
-      '@type': 'SoftwareApplication',
-      '@id': 'https://harshapex.com.lk/#pos',
-      name: 'Harsh Apex POS',
-      operatingSystem: 'Web Browser, Windows, macOS, Android, iOS',
-      applicationCategory: 'BusinessApplication',
-      description:
-        'Cloud-synchronized Point of Sale (POS) and retail billing software engineered for Sri Lankan retail shops, mini marts, and small businesses with barcode scanning, thermal printing, and WhatsApp receipts.',
-      url: 'https://harshapex.com.lk/pos',
-      offers: {
-        '@type': 'Offer',
-        price: '2500',
-        priceCurrency: 'LKR',
-        priceValidUntil: '2028-12-31',
-        description: 'Monthly SaaS license with 7-Day Free Trial. Zero upfront fee.',
-        eligibleDuration: {
-          '@type': 'QuantitativeValue',
-          value: 1,
-          unitCode: 'MON',
-        },
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        ratingCount: '25',
-      },
-    },
+
     {
       '@type': 'WebSite',
       '@id': 'https://harshapex.com.lk/#website',
       url: 'https://harshapex.com.lk',
       name: 'Harsh Apex Digital Solutions',
-      description: 'Sri Lanka’s #1 Digital Solutions, Software & Web Design Agency',
+      description: 'Digital Solutions, Software & Web Design Agency in Sri Lanka',
       publisher: { '@id': 'https://harshapex.com.lk/#organization' },
       inLanguage: ['en-US', 'si-LK'],
       potentialAction: {
@@ -443,18 +378,10 @@ const jsonLd = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'What makes Harsh Apex the #1 digital solutions and web development agency in Sri Lanka?',
+          name: 'What makes Harsh Apex a strong choice for digital solutions and web development agency in Sri Lanka?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Harsh Apex Digital Solutions combines cutting-edge engineering (Next.js 16, React 19, TypeScript) with bespoke design and budget-friendly pricing. Unlike agencies that use slow templates, we build custom high-performance websites, POS billing systems, ERPs, and mobile apps with zero monthly lock-in fees and verified 5-star results.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What is Harsh Apex POS and how much does it cost in Sri Lanka?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Harsh Apex POS is a modern retail billing and stock management platform designed for Sri Lankan retail shops, groceries, and mini marts. It costs Rs. 2,500 per month and includes a full 7-day free trial with barcode scanning, 58mm/80mm thermal receipt printing, daily sales reports, and customer WhatsApp receipts.',
+            text: 'Harsh Apex Digital Solutions combines cutting-edge engineering (Next.js 16, React 19, TypeScript) with bespoke design and budget-friendly pricing. Unlike agencies that use slow templates, we build custom high-performance websites, POS billing systems, ERPs, and mobile apps with zero monthly lock-in fees.',
           },
         },
         {

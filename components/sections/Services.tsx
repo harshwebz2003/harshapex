@@ -200,15 +200,6 @@ function ServiceCard({ service, index }: { service: ServiceItem; index: number }
 
         {/* CTA Inquire Action */}
         <div className="flex flex-wrap items-center gap-3">
-          {service.number === '02' && (
-            <a
-              href="/pos"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#6DD5C4]/15 hover:bg-[#6DD5C4]/25 border border-[#6DD5C4]/40 text-[#6DD5C4] text-[11px] font-mono font-bold tracking-wider uppercase transition-all duration-300 shadow-[0_0_15px_rgba(109,213,196,0.2)] hover:scale-105"
-            >
-              <span>Explore POS SaaS (Rs. 2,500/mo)</span>
-              <span>→</span>
-            </a>
-          )}
           <a
             href={waUrl}
             target="_blank"
@@ -474,7 +465,7 @@ export default function Services() {
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8 text-center lg:text-left">
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#6DD5C4]/10 border border-[#6DD5C4]/30 text-[#6DD5C4] text-[11px] sm:text-xs font-mono font-semibold tracking-wider uppercase mb-3 sm:mb-4">
-                <span>⚡</span> Flexible &amp; Budget-Friendly Pricing
+                <span>⚡</span> Contact for Prices
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-2.5 sm:mb-3 font-display">
                 Need a Custom POS System, ERP, or Mobile App at a{' '}
@@ -486,18 +477,12 @@ export default function Services() {
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto shrink-0">
               <a
-                href="/pos"
-                className="w-full sm:w-auto px-6 py-3.5 sm:py-4 rounded-full bg-white/[0.08] hover:bg-white/[0.15] border border-[#6DD5C4]/50 text-[#6DD5C4] font-semibold text-xs md:text-sm uppercase tracking-wider font-mono hover:scale-105 active:scale-95 transition-all duration-300 text-center"
-              >
-                Explore POS SaaS (Rs. 2,500/mo) →
-              </a>
-              <a
                 href="https://wa.me/94770663154?text=Hello%20Harsh%20Apex,%20I%20would%20like%20to%20discuss%20a%20Custom%20POS,%20ERP,%20or%20Mobile%20App%20tailored%20to%20my%20budget."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-7 sm:px-9 py-3.5 sm:py-4 rounded-full bg-gradient-to-r from-[#6DD5C4] via-[#B8C0FF] to-[#E7D8FF] text-[#0D0B1A] font-semibold text-xs md:text-sm uppercase tracking-wider font-mono shadow-[0_0_35px_rgba(109,213,196,0.35)] hover:shadow-[0_0_50px_rgba(109,213,196,0.6)] hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer text-center"
               >
-                Get Custom System →
+                Contact for Prices →
               </a>
             </div>
           </div>

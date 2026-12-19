@@ -232,50 +232,7 @@ export default function TechStack() {
       </div>
 
       {/* Marquee Track 2 (Rightward Reverse Flow for Visual Grandeur) */}
-      <div className="relative w-full overflow-hidden">
-        <div className="absolute left-0 top-0 bottom-0 w-24 sm:w-40 bg-gradient-to-r from-[#0D0B1A] to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-24 sm:w-40 bg-gradient-to-l from-[#0D0B1A] to-transparent z-10 pointer-events-none" />
-
-        <div className="flex gap-4 sm:gap-6 overflow-hidden">
-          <div className="flex gap-4 sm:gap-6 shrink-0 animate-marquee-reverse hover:[animation-play-state:paused]">
-            {[...verifiedTechStack].reverse().map((tech) => (
-              <div
-                key={`track2-a-${tech.name}`}
-                className="group flex items-center gap-3.5 px-4 py-3 sm:px-5 sm:py-3.5 rounded-2xl border border-[#B8C0FF]/15 bg-[#1A1630]/60 hover:border-[#B8C0FF]/40 backdrop-blur-md transition-all duration-300 hover:scale-[1.02]"
-              >
-                <div className="w-2 h-2 rounded-full bg-[#6DD5C4] animate-pulse" />
-                <span className="text-xs sm:text-sm font-semibold text-white/90 font-mono">
-                  {tech.name}
-                </span>
-                <span className="text-[10px] text-[#E7D8FF]/50 uppercase tracking-wider font-mono">
-                  / {tech.category}
-                </span>
-              </div>
-            ))}
-          </div>
-
-          {/* Duplicate set for reverse continuous loop */}
-          <div
-            className="flex gap-4 sm:gap-6 shrink-0 animate-marquee-reverse hover:[animation-play-state:paused]"
-            aria-hidden="true"
-          >
-            {[...verifiedTechStack].reverse().map((tech) => (
-              <div
-                key={`track2-b-${tech.name}`}
-                className="group flex items-center gap-3.5 px-4 py-3 sm:px-5 sm:py-3.5 rounded-2xl border border-[#B8C0FF]/15 bg-[#1A1630]/60 hover:border-[#B8C0FF]/40 backdrop-blur-md transition-all duration-300 hover:scale-[1.02]"
-              >
-                <div className="w-2 h-2 rounded-full bg-[#6DD5C4] animate-pulse" />
-                <span className="text-xs sm:text-sm font-semibold text-white/90 font-mono">
-                  {tech.name}
-                </span>
-                <span className="text-[10px] text-[#E7D8FF]/50 uppercase tracking-wider font-mono">
-                  / {tech.category}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
+      
     </section>
   );
 }

@@ -25,7 +25,17 @@ const firebaseConfig = {
 const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApp();
 const db = getDatabase(app);
 
+const isLiveDomain = (p: { link?: string }) =>
+  !!p.link && p.link.startsWith('http') && !/(netlify\.app|github\.io|vercel\.app)/.test(p.link);
+
 const initialProjects = [
+  { title: 'TONDEL.LK', category: 'Electronics Marketplace', img: '/clients/tondel.jpg', tags: ['E-Commerce', 'Web'], link: 'https://tondel.lk', recent: true },
+  { title: 'Paintzone.lk', category: 'Paint & Hardware Store', img: '/clients/paintzone.jpg', tags: ['E-Commerce', 'Web'], link: 'https://paintzone.lk', recent: true },
+  { title: 'RD Computers', category: 'Computer Store, Minuwangoda', img: '/clients/rdcomputers.jpg', tags: ['E-Commerce', 'Web'], link: 'https://rdcomputers.lk', recent: true },
+  { title: 'Sri Lanka Bike Rentals', category: 'Bike Rentals + Booking System', img: '/clients/slbr.jpg', tags: ['Tourism', 'Web', 'App'], link: 'https://srilankabikerentals.lk', recent: true },
+  { title: 'C.NET Holdings', category: 'Corporate Holding Company', img: '/clients/cnet.jpg', tags: ['Brand', 'Web'], link: 'https://www.cnet-holdings.com', recent: true },
+  { title: 'Petrocon Technical Works', category: 'Oil & Gas Services, UAE', img: '/clients/petrocon.jpg', tags: ['Brand', 'Web'], link: 'https://www.petrocon.ae', recent: true },
+  { title: 'Pak Arab Manpower Supply', category: 'Manpower Supply, Abu Dhabi', img: '/clients/pakarab.jpg', tags: ['Brand', 'Web'], link: 'https://pakarabmanpowersupply.ae', recent: true },
   {
     title: 'Anu Villa Unawatuna',
     category: 'Luxury Villa & Resort',
@@ -146,7 +156,8 @@ export default function Projects() {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [activeFilter, setActiveFilter] = useState('All');
   const [viewMode, setViewMode] = useState<'slider' | 'grid'>('slider');
-  const [projectList, setProjectList] = useState<any[]>(initialProjects);
+  const [projectList, setProjectListRaw] = useState<any[]>(initialProjects.filter(isLiveDomain));
+  const setProjectList = (list: any[]) => setProjectListRaw(list.filter(isLiveDomain));
 
   // Left to right auto-scroll on mobile view
   useEffect(() => {

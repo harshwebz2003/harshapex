@@ -9,9 +9,9 @@ gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
   { value: 25, suffix: '+', label: 'Production Systems' },
-  { value: 3, suffix: '+', label: 'Years Engineering' },
-  { value: 98, suffix: '%', label: 'Client Retention' },
-  { value: 3, suffix: '+', label: 'Global Markets' },
+  { value: 2, suffix: '+', label: 'Years Engineering' },
+  { value: 100, suffix: '%', label: 'Custom-Coded' },
+  { value: 2, suffix: '', label: 'Countries (LK & UAE)' },
 ];
 
 const pillars = [
@@ -41,7 +41,7 @@ export default function AgencyIntro() {
           ease: 'power4.inOut',
           scrollTrigger: {
             trigger: imageRef.current,
-            start: 'top 75%',
+            start: 'top 92%',
             once: true,
           },
         }
@@ -59,7 +59,7 @@ export default function AgencyIntro() {
           ease: 'power3.out',
           scrollTrigger: {
             trigger: textRef.current,
-            start: 'top 75%',
+            start: 'top 92%',
             once: true,
           },
         }

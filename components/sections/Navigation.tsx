@@ -11,7 +11,6 @@ gsap.registerPlugin(ScrollTrigger);
 
 const navLinks = [
   { label: 'Solutions', href: '#solutions' },
-  { label: 'POS System', href: '/pos', badge: 'SAAS' },
   { label: 'Products', href: '#products' },
   { label: 'Work', href: '#projects' },
   { label: 'About', href: '#about' },
@@ -86,7 +85,7 @@ export default function Navigation() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="relative z-10 transition-transform duration-300 hover:scale-[1.02] active:scale-[0.98]">
-            <Image src="/logo.png" alt="Harsh Apex" width={110} height={36} className="object-contain sm:w-[120px] sm:h-[40px]" priority />
+            <Image src="/logo.png" alt="Harsh Apex" width={120} height={40} className="object-contain h-10 w-10 sm:h-11 sm:w-11" priority />
           </Link>
 
           {/* Desktop nav */}

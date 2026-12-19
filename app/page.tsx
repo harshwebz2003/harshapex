@@ -9,19 +9,15 @@ import TrustedBy from '@/components/sections/TrustedBy';
 import AgencyIntro from '@/components/sections/AgencyIntro';
 import Services from '@/components/sections/Services';
 import ProductsShowcase from '@/components/sections/ProductsShowcase';
-import WhyChooseUs from '@/components/sections/WhyChooseUs';
 import TechStack from '@/components/sections/TechStack';
 import Process from '@/components/sections/Process';
 import Projects from '@/components/sections/Projects';
 import CaseStudies from '@/components/sections/CaseStudies';
-import Statistics from '@/components/sections/Statistics';
 import Testimonials from '@/components/sections/Testimonials';
-import Pricing from '@/components/sections/Pricing';
 import FAQ from '@/components/sections/FAQ';
 import CTA from '@/components/sections/CTA';
 import Footer from '@/components/sections/Footer';
 import WhatsAppButton from '@/components/sections/WhatsAppButton';
-import PosAdSection from '@/components/sections/PosAdSection';
 
 const LoadingScreen = dynamic(() => import('@/components/sections/LoadingScreen'), { ssr: false });
 
@@ -50,12 +46,6 @@ export default function HomePage() {
         {/* 6. Products Showcase (Flagship Business Suites) */}
         <ProductsShowcase />
 
-        {/* 6.1 Featured POS Promo Ad Section (Official Retail Banner) */}
-        <PosAdSection />
-
-        {/* 7. Why Choose Us (We Don't Just Design. We Build.) */}
-        <WhyChooseUs />
-
         {/* 8. Modern Technology Stack */}
         <TechStack />
 
@@ -68,14 +58,8 @@ export default function HomePage() {
         {/* 11. Case Studies */}
         <CaseStudies />
 
-        {/* 12. Statistics & Measurable Results */}
-        <Statistics />
-
         {/* 13. Client Testimonials */}
         <Testimonials />
-
-        {/* 14. Transparent Pricing & Investment */}
-        <Pricing />
 
         {/* 15. Frequently Asked Questions */}
         <FAQ />

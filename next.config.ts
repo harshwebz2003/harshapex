@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ['gsap', 'firebase'],
   },
+  async redirects() {
+    return [{ source: '/pos', destination: '/', permanent: false }];
+  },
   async headers() {
     return [
       {
