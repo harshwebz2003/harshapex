@@ -3,18 +3,35 @@ export const wa = (t: string) => `${WA}?text=${encodeURIComponent(t)}`;
 export const EMAIL = 'chamilka.ch@gmail.com';
 export const PHONE = '+94 77 066 3154';
 
+const L = (k: string) => `/clients/logos/${k}.webp`;
+
+/** Live client websites (linked) */
 export const clients = [
-  { name: 'TONDEL.LK', logo: '/clients/tondel-logo.png', url: 'https://tondel.lk' },
-  { name: 'Paintzone.lk', logo: '/clients/paintzone-logo.png', url: 'https://paintzone.lk' },
-  { name: 'RD Computers', logo: '/clients/rdcomputers-logo.png', url: 'https://rdcomputers.lk' },
-  { name: 'Sri Lanka Bike Rentals', logo: '/clients/slbr-logo.png', url: 'https://srilankabikerentals.lk' },
-  { name: 'C.NET Holdings', logo: '/clients/cnet-logo.png', url: 'https://www.cnet-holdings.com', dark: true },
-  { name: 'Petrocon Technical Works', logo: '/clients/petrocon-logo.png', url: 'https://www.petrocon.ae', dark: true },
-  { name: 'Pak Arab Manpower Supply', logo: '/clients/pakarab-logo.png', url: 'https://pakarabmanpowersupply.ae', dark: true },
-  { name: 'Anu Villa Unawatuna', url: 'https://www.msaanuvilla.com/' },
-  { name: 'Tilnogz Photography', url: 'https://www.tilnogzphotography.com.lk/' },
-  { name: 'Kekulama Eco Cabana', url: 'https://www.kekulamaecocabanagalle.com/' },
-  { name: 'Neat Construction', url: 'https://www.neat-construction.com/' },
+  { name: 'TONDEL.LK', logo: L('tondel'), url: 'https://tondel.lk' },
+  { name: 'Paintzone.lk', logo: L('paintzone'), url: 'https://paintzone.lk' },
+  { name: 'RD Computers', logo: L('rdcomputers'), url: 'https://rdcomputers.lk' },
+  { name: 'Sri Lanka Bike Rentals', logo: L('slbr'), url: 'https://srilankabikerentals.lk' },
+  { name: 'C.NET Holdings', logo: L('cnet'), url: 'https://www.cnet-holdings.com' },
+  { name: 'Petrocon Technical Works', logo: L('petrocon'), url: 'https://www.petrocon.ae' },
+  { name: 'Pak Arab Manpower Supply', logo: L('pakarab'), url: 'https://pakarabmanpowersupply.ae' },
+  { name: 'M.S.A Anu Villa', logo: L('anuvilla'), url: 'https://www.msaanuvilla.com/' },
+  { name: 'Tilnogz Photography', logo: L('tilnogz'), url: 'https://www.tilnogzphotography.com.lk/' },
+  { name: 'Kekulama Eco Cabana', logo: L('kekulama'), url: 'https://www.kekulamaecocabanagalle.com/' },
+  { name: 'NEAT Construction', logo: L('neat'), url: 'https://www.neat-construction.com/' },
+];
+
+/** Other brands, websites & systems we have worked on */
+export const brands = [
+  { name: 'Five Season Salon', logo: L('fiveseason') },
+  { name: 'Alami Villas', logo: L('alami') },
+  { name: 'Ceylonya Foods', logo: L('ceylonya') },
+  { name: 'BestPrices.lk', logo: L('bestprices') },
+  { name: 'Madu Curtains', logo: L('madu') },
+  { name: 'Handy Racks', logo: L('handyracks') },
+  { name: 'Sanjeewa Distribution', logo: L('sanjeewa') },
+  { name: 'C.NET Travel', logo: L('cnettravel') },
+  { name: 'C.NET Engineering', logo: L('cneteng') },
+  { name: 'Apple Vision', logo: L('applevision') },
 ];
 
 /** Real client screenshots — portfolio case studies */

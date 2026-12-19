@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { Arrow, CursorLabel, Magnetic, SiteFooter, SiteNav, useEditorialMotion } from './Chrome';
-import { clients, EMAIL, faqs, PHONE, products, services, steps, WA, wa, work } from './data';
+import { brands, clients, EMAIL, faqs, PHONE, products, services, steps, WA, wa, work } from './data';
 
 function Label({ children, light }: { children: React.ReactNode; light?: boolean }) {
   return (
@@ -82,32 +82,42 @@ export default function EditorialHome() {
           </div>
         </section>
 
-        {/* ——— CLIENTS ——— */}
-        <section aria-label="Clients" className="py-16 sm:py-24 overflow-hidden">
-          <div className="mx-auto max-w-[1440px] px-5 sm:px-10 mb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-            <Label>Trusted by</Label>
-            <p className="ed-sans text-sm text-[#6b665f]">Live client websites — tap a logo to visit</p>
-          </div>
-          <div className="relative">
-            <div className="absolute inset-y-0 left-0 w-12 sm:w-32 bg-gradient-to-r from-[#EFECE6] to-transparent z-10 pointer-events-none" />
-            <div className="absolute inset-y-0 right-0 w-12 sm:w-32 bg-gradient-to-l from-[#EFECE6] to-transparent z-10 pointer-events-none" />
-            <div className="flex gap-3 overflow-hidden">
-              {[0, 1].map((k) => (
-                <div key={k} aria-hidden={k === 1} className="flex gap-3 shrink-0 animate-marquee hover:[animation-play-state:paused] motion-reduce:animate-none">
-                  {clients.map((c) => (
-                    <a key={c.name + k} href={c.url} target="_blank" rel="noopener noreferrer" title={c.name} tabIndex={k ? -1 : undefined}
-                      className={`shrink-0 h-[84px] min-w-[170px] px-7 rounded-[4px] flex items-center justify-center transition-colors ${c.logo ? (c.dark ? 'bg-[#1c2333]' : 'bg-white') : 'bg-[#E4E0D8] hover:bg-white'}`}>
-                      {c.logo ? (
-                        <Image src={c.logo} alt={`${c.name} logo`} width={220} height={64} className="h-12 w-auto object-contain" />
-                      ) : (
-                        <span className="ed-serif text-[22px] whitespace-nowrap">{c.name}</span>
-                      )}
-                    </a>
-                  ))}
-                </div>
-              ))}
+        {/* ——— CLIENTS (real client logos) ——— */}
+        <section aria-labelledby="clients-title" className="py-20 sm:py-28 overflow-hidden">
+          <div className="mx-auto max-w-[1440px] px-5 sm:px-10 mb-10 sm:mb-14 grid lg:grid-cols-12 gap-6 items-end">
+            <div className="lg:col-span-7">
+              <Label>Trusted by</Label>
+              <h2 id="clients-title" data-split className="ed-serif mt-5 text-5xl sm:text-7xl leading-[0.95] tracking-[-0.03em]">Brands that <em>build</em> with us</h2>
             </div>
+            <p data-fade className="lg:col-span-4 lg:col-start-9 ed-sans text-[15px] text-[#6b665f]">Businesses across Sri Lanka and the UAE. Top row: live client websites — tap a logo to visit.</p>
           </div>
+          {[
+            { list: clients, rev: false },
+            { list: brands, rev: true },
+          ].map(({ list, rev }, row) => (
+            <div key={row} className={`relative ${row ? 'mt-3 sm:mt-4' : ''}`}>
+              <div className="absolute inset-y-0 left-0 w-12 sm:w-40 bg-gradient-to-r from-[#EFECE6] to-transparent z-10 pointer-events-none" />
+              <div className="absolute inset-y-0 right-0 w-12 sm:w-40 bg-gradient-to-l from-[#EFECE6] to-transparent z-10 pointer-events-none" />
+              <div className="flex gap-3 sm:gap-4 overflow-hidden">
+                {[0, 1].map((k) => (
+                  <div key={k} aria-hidden={k === 1} className={`flex gap-3 sm:gap-4 shrink-0 ${rev ? 'animate-marquee-reverse' : 'animate-marquee'} hover:[animation-play-state:paused] motion-reduce:animate-none`}>
+                    {list.map((c) => {
+                      const inner = (
+                        <Image src={c.logo} alt={`${c.name} logo`} width={220} height={120} loading="lazy"
+                          className="max-h-[68px] sm:max-h-[80px] max-w-[150px] sm:max-w-[170px] w-auto h-auto object-contain md:grayscale md:opacity-80 md:group-hover:grayscale-0 md:group-hover:opacity-100 transition-[filter,opacity] duration-500" />
+                      );
+                      const cls = 'group shrink-0 h-[110px] sm:h-[128px] w-[200px] sm:w-[232px] rounded-[4px] bg-white flex items-center justify-center p-4 transition-transform duration-500 hover:-translate-y-1';
+                      return 'url' in c ? (
+                        <a key={c.name + k} href={(c as { url: string }).url} target="_blank" rel="noopener noreferrer" title={`${c.name} — visit website`} tabIndex={k ? -1 : undefined} className={cls}>{inner}</a>
+                      ) : (
+                        <div key={c.name + k} title={c.name} className={cls}>{inner}</div>
+                      );
+                    })}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
         </section>
 
         {/* ——— STATEMENT ——— */}
