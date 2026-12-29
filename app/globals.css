@@ -561,6 +561,7 @@ html.light #trusted span {
 .ed-sans { font-family: 'Inter Tight Variable', ui-sans-serif, system-ui, sans-serif; }
 .ed-serif, .ed h1.ed-serif, .ed h2.ed-serif, .ed h3.ed-serif { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; }
 .ed em { font-style: italic; }
+.ed main[lang="si"] :is(h1, h2, h3) { font-family: 'Inter Tight Variable', 'Noto Sans Sinhala', 'Iskoola Pota', 'Sinhala Sangam MN', sans-serif; letter-spacing: 0; }
 .ed .sw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 .ed .swi { display: inline-block; will-change: transform; }
 .ed-link { position: relative; }

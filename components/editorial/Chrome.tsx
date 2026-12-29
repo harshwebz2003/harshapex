@@ -9,6 +9,7 @@ import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { EMAIL, PHONE, WA } from './data';
+import { landingLinks } from './links';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -301,6 +302,14 @@ export function SiteFooter() {
             </button>
           </div>
         </div>
+
+        <nav aria-label="Services" className="ed-sans mt-14">
+          <p className="text-white/40 text-sm mb-3">Services</p>
+          <ul className="flex flex-wrap gap-x-7 gap-y-1">
+            {landingLinks.map(([l, h]) => <li key={h}><Link href={h} prefetch={false} className="inline-block py-1.5 text-white/80 hover:text-white ed-link">{l}</Link></li>)}
+            <li><Link href="/si" lang="si" prefetch={false} className="inline-block py-1.5 text-white/80 hover:text-white ed-link">සිංහල</Link></li>
+          </ul>
+        </nav>
 
         <div className="ft-line mt-16 h-px w-full bg-white/20 origin-left" />
 

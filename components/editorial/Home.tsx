@@ -5,6 +5,8 @@ import { useRef, useState } from 'react';
 import OriginalHero from './OriginalHero';
 import Gallery3D from './Gallery3D';
 import { Arrow, CursorLabel, Magnetic, SiteFooter, SiteNav, useEditorialMotion } from './Chrome';
+import Link from 'next/link';
+import { serviceHref } from './links';
 import { brands, clients, EMAIL, faqs, PHONE, products, services, steps, WA, wa, work } from './data';
 
 function Label({ children, light }: { children: React.ReactNode; light?: boolean }) {
@@ -128,6 +130,7 @@ export default function EditorialHome() {
                     <a href={wa(`Hello Harsh Apex, I'm interested in ${s.t}.`)} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center gap-2 ed-sans text-[15px] ed-link">
                       Enquire on WhatsApp <Arrow />
                     </a>
+                    <Link href={serviceHref[s.id]} prefetch={false} className="mt-7 ml-7 inline-flex ed-sans text-[15px] ed-link">More about {s.t}</Link>
                   </div>
                 </article>
               );

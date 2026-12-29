@@ -8,6 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'],
         allow: '/',
+        disallow: ['/admin.html'],
       },
     ],
     sitemap: 'https://harshapex.com.lk/sitemap.xml',

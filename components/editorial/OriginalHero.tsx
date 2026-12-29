@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -248,7 +248,7 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
         <div className="hero-badge inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full border border-[#6DD5C4]/30 bg-[#6DD5C4]/5 mb-6 sm:mb-8 opacity-0">
           <span className="w-1.5 h-1.5 rounded-full bg-[#6DD5C4] animate-pulse" />
           <span className="text-[10px] sm:text-xs tracking-[0.25em] sm:tracking-[0.3em] text-gradient-dual font-medium uppercase font-mono">
-            DIGITAL SOLUTIONS & SOFTWARE COMPANY
+            Web design & software company · Galle, Sri Lanka
           </span>
         </div>
 
@@ -258,9 +258,9 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
           className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-[1.1] sm:leading-[1.05] tracking-[-0.03em] text-white mb-6 sm:mb-8 font-display break-words"
         >
           {words.map((word, i) => (
+            <Fragment key={i}>
             <span
-              key={i}
-              className="word inline-block mr-[0.22em] last:mr-0 overflow-hidden align-top"
+              className="word inline-block overflow-hidden align-top"
             >
               <span
                 className={`word-inner inline-block opacity-0 ${
@@ -273,7 +273,8 @@ export default function Hero({ isLoaded = true }: { isLoaded?: boolean }) {
               >
                 {word}
               </span>
-            </span>
+            </span>{' '}
+            </Fragment>
           ))}
         </h1>
 

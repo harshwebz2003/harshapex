@@ -14,9 +14,9 @@ import { siteJsonLd } from '@/components/editorial/schema';
 
 const SITE = 'https://harshapex.com.lk';
 const OG = `${SITE}/media/social/01-og-harsh-apex.png`;
-const TITLE = 'Harsh Apex | Web Design, POS & ERP Software Company in Galle, Sri Lanka';
+const TITLE = 'Web Design, POS & ERP Software in Galle, Sri Lanka | Harsh Apex';
 const DESC =
-  'Harsh Apex Digital Solutions designs and builds premium websites, e-commerce stores, POS & billing systems, ERP software and AI WhatsApp automation for businesses in Sri Lanka and the UAE. Based in Galle, Sri Lanka.';
+  'Harsh Apex builds websites, online stores, POS and billing systems, ERP software and WhatsApp automation for businesses in Sri Lanka and the UAE. Free quote.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
