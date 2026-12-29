@@ -5,7 +5,7 @@ import Shell from '@/components/editorial/Shell';
 import { landings } from '@/components/editorial/landing';
 import { pageMeta } from '@/components/editorial/meta';
 
-const SITE = 'https://harshapex.com.lk';
+const SITE = 'https://www.harshapex.com.lk';
 export const metadata: Metadata = pageMeta(
   'Web Design, POS & Software Services | Harsh Apex',
   'All Harsh Apex services: web design, online stores, POS and billing, ERP software, WhatsApp automation, hotel websites and branding in Sri Lanka and the UAE.',

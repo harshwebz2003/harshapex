@@ -6,7 +6,7 @@ import { PHONE, wa } from '@/components/editorial/data';
 import { pageMeta } from '@/components/editorial/meta';
 import WhatsAppButton from '@/components/sections/WhatsAppButton';
 
-const SITE = 'https://harshapex.com.lk';
+const SITE = 'https://www.harshapex.com.lk';
 const TITLE = 'වෙබ් අඩවි සහ POS පද්ධති නිර්මාණය, ගාල්ල | Harsh Apex';
 const DESC = 'ශ්‍රී ලංකාවේ ව්‍යාපාර සඳහා වෙබ් අඩවි, ඔන්ලයින් ෂොප්, සිංහල බිල් සහිත POS, ERP සහ WhatsApp ස්වයංක්‍රීයකරණය. නොමිලේ මිල ගණන් විමසන්න.';
 

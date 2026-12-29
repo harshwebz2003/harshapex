@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { landings } from '@/components/editorial/landing';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://harshapex.com.lk';
+  const base = 'https://www.harshapex.com.lk';
   const lastModified = new Date('2026-12-29');
   return [
     { url: `${base}/`, lastModified, changeFrequency: 'weekly', priority: 1, images: [`${base}/media/social/01-og-harsh-apex.png`] },

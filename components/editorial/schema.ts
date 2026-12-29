@@ -2,7 +2,7 @@ import type { Landing } from './landing';
 import { serviceHref } from './links';
 import { faqs, products, services, work, EMAIL } from './data';
 
-const SITE = 'https://harshapex.com.lk';
+const SITE = 'https://www.harshapex.com.lk';
 const OG = `${SITE}/media/social/01-og-harsh-apex.png`;
 const TITLE = 'Web Design, POS & ERP Software in Galle, Sri Lanka | Harsh Apex';
 const DESC =

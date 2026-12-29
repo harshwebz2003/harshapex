@@ -12,7 +12,7 @@ const magoa = localFont({
 
 import { siteJsonLd } from '@/components/editorial/schema';
 
-const SITE = 'https://harshapex.com.lk';
+const SITE = 'https://www.harshapex.com.lk';
 const OG = `${SITE}/media/social/01-og-harsh-apex.png`;
 const TITLE = 'Web Design, POS & ERP Software in Galle, Sri Lanka | Harsh Apex';
 const DESC =

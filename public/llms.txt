@@ -2,7 +2,7 @@
 
 > Web design and software studio based in Galle, Sri Lanka. Harsh Apex designs and hand-codes premium business websites, e-commerce stores, POS and billing systems, ERP business software, AI and WhatsApp automation, and brand identities for businesses in Sri Lanka and the United Arab Emirates. Founded and led by Chamilka Harshan (designer and developer).
 
-- Website: https://harshapex.com.lk
+- Website: https://www.harshapex.com.lk
 - Location: Galle, Southern Province, Sri Lanka
 - Areas served: Sri Lanka, United Arab Emirates (remote)
 - Contact: WhatsApp +94 77 066 3154 (https://wa.me/94770663154)
@@ -19,16 +19,16 @@
 
 ## Service pages
 
-- [Web design in Sri Lanka](https://harshapex.com.lk/services/web-design-sri-lanka): Custom, mobile-first business websites for companies in Sri Lanka, hand-coded with SEO, WhatsApp and Google Maps built in. Most are ready in 1–3 weeks. Free quote.
-- [Web design in Galle](https://harshapex.com.lk/services/web-design-galle): Web designer based in Galle, building websites for villas, shops, salons and services in Galle, Unawatuna and the south coast. Talk directly to the founder on WhatsApp.
-- [E-commerce websites](https://harshapex.com.lk/services/ecommerce-website-sri-lanka): Online stores for Sri Lankan retailers: product catalogue, cart, payment gateway, WhatsApp orders and an admin panel. See live stores we built, then get a free quote.
-- [POS systems](https://harshapex.com.lk/services/pos-system-sri-lanka): POS and billing systems for shops in Sri Lanka: barcode, thermal receipts, stock and credit. Choose offline TILLVORA POS or a custom multi-branch system.
-- [ERP software](https://harshapex.com.lk/services/erp-software-sri-lanka): Custom ERP and business software in Sri Lanka: inventory, purchasing, HR and payroll, bookings and profit & loss reports in one dashboard, built around your work.
-- [WhatsApp & AI automation](https://harshapex.com.lk/services/whatsapp-automation-sri-lanka): AI chatbots and WhatsApp automation for Sri Lankan businesses: answer common questions, send order and payment alerts, and sync leads to your CRM. Free quote.
-- [Hotel & villa websites](https://harshapex.com.lk/services/hotel-website-design-sri-lanka): Websites for hotels, villas, guesthouses and tour businesses in Sri Lanka, with direct booking enquiries by WhatsApp. See live villa and eco resort sites we built.
-- [Web design for the UAE](https://harshapex.com.lk/services/web-design-uae): Corporate websites for companies in Abu Dhabi and across the UAE, built remotely from Sri Lanka. See live sites for oil and gas and manpower firms. Free quote.
-- [Logo & branding](https://harshapex.com.lk/services/logo-design-sri-lanka): Logo design and branding for Sri Lankan businesses: logo, colours, typography, social media and print, by the same studio that can build your website.
-- [සිංහල](https://harshapex.com.lk/si): Services and common questions in Sinhala.
+- [Web design in Sri Lanka](https://www.harshapex.com.lk/services/web-design-sri-lanka): Custom, mobile-first business websites for companies in Sri Lanka, hand-coded with SEO, WhatsApp and Google Maps built in. Most are ready in 1–3 weeks. Free quote.
+- [Web design in Galle](https://www.harshapex.com.lk/services/web-design-galle): Web designer based in Galle, building websites for villas, shops, salons and services in Galle, Unawatuna and the south coast. Talk directly to the founder on WhatsApp.
+- [E-commerce websites](https://www.harshapex.com.lk/services/ecommerce-website-sri-lanka): Online stores for Sri Lankan retailers: product catalogue, cart, payment gateway, WhatsApp orders and an admin panel. See live stores we built, then get a free quote.
+- [POS systems](https://www.harshapex.com.lk/services/pos-system-sri-lanka): POS and billing systems for shops in Sri Lanka: barcode, thermal receipts, stock and credit. Choose offline TILLVORA POS or a custom multi-branch system.
+- [ERP software](https://www.harshapex.com.lk/services/erp-software-sri-lanka): Custom ERP and business software in Sri Lanka: inventory, purchasing, HR and payroll, bookings and profit & loss reports in one dashboard, built around your work.
+- [WhatsApp & AI automation](https://www.harshapex.com.lk/services/whatsapp-automation-sri-lanka): AI chatbots and WhatsApp automation for Sri Lankan businesses: answer common questions, send order and payment alerts, and sync leads to your CRM. Free quote.
+- [Hotel & villa websites](https://www.harshapex.com.lk/services/hotel-website-design-sri-lanka): Websites for hotels, villas, guesthouses and tour businesses in Sri Lanka, with direct booking enquiries by WhatsApp. See live villa and eco resort sites we built.
+- [Web design for the UAE](https://www.harshapex.com.lk/services/web-design-uae): Corporate websites for companies in Abu Dhabi and across the UAE, built remotely from Sri Lanka. See live sites for oil and gas and manpower firms. Free quote.
+- [Logo & branding](https://www.harshapex.com.lk/services/logo-design-sri-lanka): Logo design and branding for Sri Lankan businesses: logo, colours, typography, social media and print, by the same studio that can build your website.
+- [සිංහල](https://www.harshapex.com.lk/si): Services and common questions in Sinhala.
 
 ## Ready-made systems
 
@@ -60,7 +60,7 @@
 
 ## Policies
 
-- Privacy Policy: https://harshapex.com.lk/privacy-policy
-- Terms & Conditions: https://harshapex.com.lk/terms-and-conditions
-- Refund Policy: https://harshapex.com.lk/refund-policy
-- Return Policy: https://harshapex.com.lk/return-policy
+- Privacy Policy: https://www.harshapex.com.lk/privacy-policy
+- Terms & Conditions: https://www.harshapex.com.lk/terms-and-conditions
+- Refund Policy: https://www.harshapex.com.lk/refund-policy
+- Return Policy: https://www.harshapex.com.lk/return-policy

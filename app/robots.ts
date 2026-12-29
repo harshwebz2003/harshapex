@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/admin.html'],
       },
     ],
-    sitemap: 'https://harshapex.com.lk/sitemap.xml',
-    host: 'https://harshapex.com.lk',
+    sitemap: 'https://www.harshapex.com.lk/sitemap.xml',
+    host: 'https://www.harshapex.com.lk',
   };
 }
