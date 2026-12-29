@@ -19,6 +19,7 @@
 
 ## Ready-made systems
 
+- TILLVORA POS: offline billing and stock software for shops in Sri Lanka, on Windows, with Sinhala and English receipts. Website: https://pos.harshapex.com.lk/ Demo: https://pos.harshapex.com.lk/demo
 - Smart Business Suite: POS, multi-branch stock, CRM, finance reports, AI chatbot and WhatsApp notifications. Demo: https://saas.harshapex.com.lk/login
 - Device & iPhone POS: IMEI/serial tracking, trade-ins, warranty cards, repair job sheets for phone shops.
 - Service & Laundry System: order intake, pickup and delivery, WhatsApp status alerts, loyalty points.

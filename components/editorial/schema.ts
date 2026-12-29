@@ -44,7 +44,7 @@ export const siteJsonLd = {
           })),
           ...products.map((p) => ({
             '@type': 'Offer',
-            itemOffered: { '@type': 'SoftwareApplication', name: p.t, description: p.s, applicationCategory: 'BusinessApplication', operatingSystem: 'Web, Windows, Android, iOS' },
+            itemOffered: { '@type': 'SoftwareApplication', name: p.t, description: p.s, applicationCategory: 'BusinessApplication', operatingSystem: p.os ?? 'Web, Windows, Android, iOS', ...(p.site ? { url: p.site } : {}) },
           })),
         ],
       },

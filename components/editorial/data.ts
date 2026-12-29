@@ -77,7 +77,8 @@ export const services = [
   },
 ];
 
-export const products = [
+export const products: { t: string; img: string; s: string; live?: string; site?: string; alt?: string; os?: string }[] = [
+  { t: 'TILLVORA POS', img: '/media/products/00-tillvora-pos.webp', alt: 'TILLVORA POS on a shop computer, with a receipt printer and barcode scanner', s: 'Offline billing and stock software for shops in Sri Lanka. Sinhala and English receipts, selling by weight, customer credit and profit reports on your own Windows computer.', site: 'https://pos.harshapex.com.lk/', live: 'https://pos.harshapex.com.lk/demo', os: 'Windows 10, Windows 11' },
   { t: 'Smart Business Suite', img: '/media/products/01-smart-business-suite.webp', s: 'POS & billing, real-time multi-branch stock, CRM, automated finance & P&L reports, AI chatbot and WhatsApp notifications.', live: 'https://saas.harshapex.com.lk/login' },
   { t: 'Device & iPhone POS', img: '/media/products/02-device-iphone-pos.webp', s: 'IMEI & serial tracking, battery-health logging, trade-ins & buyback, warranty cards and technician repair job sheets.' },
   { t: 'Service & Laundry System', img: '/media/products/03-service-laundry-system.webp', s: 'Order intake, pickup & delivery scheduling, WhatsApp status alerts, garment tagging, driver settlements and loyalty points.' },

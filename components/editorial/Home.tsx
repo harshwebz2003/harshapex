@@ -188,17 +188,23 @@ export default function EditorialHome() {
               {products.map((p, i) => (
                 <div key={p.t} data-fade className="py-8 sm:py-10 grid sm:grid-cols-12 gap-5 sm:gap-6 group">
                   <div className="sm:col-span-5 relative aspect-[4/3] overflow-hidden rounded-[4px] bg-[#d9d4cb]">
-                    <Image src={p.img} alt={`${p.t} — illustrative interface`} fill loading="lazy" sizes="(max-width:640px) 100vw, (max-width:1024px) 40vw, 300px" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+                    <Image src={p.img} alt={p.alt ?? `${p.t} — illustrative interface`} fill loading="lazy" sizes="(max-width:640px) 100vw, (max-width:1024px) 40vw, 300px" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
                   </div>
                   <div className="sm:col-span-7">
                     <div className="ed-sans text-[13px] text-[#6b665f]">0{i + 1}</div>
                     <h3 className="ed-serif mt-2 text-4xl lg:text-[2.6rem] tracking-[-0.02em] group-hover:italic transition-all">{p.t}</h3>
                     <p className="ed-sans mt-3 text-[#3d3a36] leading-relaxed max-w-xl">{p.s}</p>
                     <div className="mt-6 flex flex-wrap gap-3 ed-sans text-[14px]">
-                      {p.live && (
+                      {p.site && (
+                        <a href={p.site} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full bg-[#161514] text-[#EFECE6] px-5 py-2.5 hover:bg-[#3a3734]">{p.t} website <Arrow /></a>
+                      )}
+                      {p.site && p.live && (
+                        <a href={p.live} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full border border-[#161514]/25 px-5 py-2.5 hover:border-[#161514]">Try the live demo</a>
+                      )}
+                      {!p.site && p.live && (
                         <a href={p.live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#161514] text-[#EFECE6] px-5 py-2.5 hover:bg-[#3a3734]">Live demo <Arrow /></a>
                       )}
-                      <a href={wa(`Hello Harsh Apex, I'd like details and prices for the ${p.t}.`)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#161514]/25 px-5 py-2.5 hover:border-[#161514]">Contact for prices</a>
+                      {!p.site && <a href={wa(`Hello Harsh Apex, I'd like details and prices for the ${p.t}.`)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#161514]/25 px-5 py-2.5 hover:border-[#161514]">Contact for prices</a>}
                     </div>
                   </div>
                 </div>
