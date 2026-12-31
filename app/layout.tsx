@@ -82,6 +82,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {children}
           </LenisProvider>
         <Analytics />
+        {/* New Year 2027 fireworks: 1 Jan 2027, 00:00 to 18:00 only. */}
+        <script async src="/newyear-2027.js" data-tz="+05:30" data-colors="#ffd166,#ff7a3d,#4cc9f0,#b388ff,#ff5d73" />
       </body>
     </html>
   );
